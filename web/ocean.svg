@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 660" preserveAspectRatio="none" fill="none">
+  <style>
+    @media (max-aspect-ratio: 6/5) {
+      .distant { display: none; }
+      .bottom { transform: translateY(330px) scaleY(.5); }
+    }
+    @media (max-aspect-ratio: 2/3) {
+      .bottom { transform: translateY(409.2px) scaleY(.38); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#c9f8f9"/><stop offset=".36" stop-color="#8ce7f4"/>
+      <stop offset=".74" stop-color="#5bc8eb"/><stop offset="1" stop-color="#339ad4"/>
+    </linearGradient>
+    <linearGradient id="rays" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".76"/><stop offset=".9" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="fish" fill="#187eaf">
+      <path d="M-22 0Q-9-11 4-7l11 5 9-6q-3 8 0 16l-9-6C3 11-12 9-22 0Z"/>
+    </g>
+    <path id="fan" d="M0 0Q6-54 2-89m-1 72q-28-15-34-38m36 9q24-6 30-38m-31 22Q-15-69-17-92m9 57q-16-19-13-34m33 52q29-13 30-35m-43 20Q-46-31-46-67M3-71q11-11 9-37m5 47q6-14 4-26" stroke-linecap="round" stroke-width="8"/>
+    <path id="kelp" d="M0 0Q-33-46-30-89-8-66 1-23Q-3-99 15-121L12-40q9-28 37-41Q34-67 15 0ZM-15 0q-4-24-43-41Q-43-16-31 0Z"/>
+    <g id="rocks">
+      <ellipse cx="0" cy="0" rx="42" ry="24"/><ellipse cx="42" cy="4" rx="22" ry="16"/>
+    </g>
+  </defs>
+  <path fill="url(#water)" d="M0 0h1440v660H0Z"/>
+  <g fill="url(#rays)">
+    <path opacity=".73" d="m385 0-385 311v229L531 0Zm186 0L45 660h70L598 0Zm58 0L235 660h205L696 0Z"/>
+    <path opacity=".54" d="M816 0 642 660h45L852 0ZM937 0 862 660h215L994 0Zm78 0 111 660h72L1044 0Zm153 0 272 472V239L1259 0Z"/>
+  </g>
+  <path d="M0 0h1440v18c-125-18-287 24-455-2S669 4 466 22Q257 40 0 15Z" fill="#fff" opacity=".50"/>
+  <g stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".59">
+    <path d="M0 31q34-3 70 2M313 56q65 5 126-3m7-2 32-2m125-19q41-5 97-1m23 1q69 9 131 4m105 23q51 6 96 4m266-8q56-9 119-9"/>
+    <path stroke-width="2.2" d="M74 105q69 10 145 2m288-38 102-6m263-11 54 3m221 51q45 7 99 0m-523-8 59-1"/>
+  </g>
+  <g class="distant" opacity=".33">
+    <use href="#fish" transform="translate(799 202) scale(.82)"/><use href="#fish" transform="translate(755 177) scale(.52)"/>
+    <use href="#fish" transform="translate(872 193) scale(.49)"/><use href="#fish" transform="translate(850 157) scale(.68)"/>
+    <use href="#fish" transform="translate(1333 427) scale(-.7 .7)"/><use href="#fish" transform="translate(1388 400) scale(-.47 .47)"/>
+    <use href="#fish" transform="translate(1403 439) scale(-.78 .78)"/>
+    <use href="#fish" transform="translate(465 521) scale(-.7 .7)"/><use href="#fish" transform="translate(530 537) scale(-.47 .47)"/>
+    <use href="#fish" transform="translate(553 502) scale(-.83 .83)"/>
+  </g>
+  <g class="distant" opacity=".78" fill="none" stroke="#fff" stroke-width="2.6">
+    <circle cx="612" cy="368" r="12"/><circle cx="642" cy="330" r="5"/><circle cx="585" cy="404" r="4"/>
+    <circle cx="65" cy="313" r="6"/><circle cx="79" cy="290" r="3"/>
+    <circle cx="1330" cy="165" r="8"/><circle cx="1351" cy="133" r="4"/>
+    <circle cx="320" cy="540" r="7"/><circle cx="302" cy="514" r="4"/>
+  </g>
+  <g class="bottom">
+  <g fill="#3488bf" opacity=".52">
+    <path d="M0 481q150 30 241 70c168 68 234 29 333 42q227-74 371-20c100 4 233-52 286-46q151 0 209-50v183H0Z"/>
+    <use href="#kelp" transform="translate(45 517) scale(.81)"/><use href="#kelp" transform="translate(222 582) scale(.64)"/>
+    <use href="#kelp" transform="translate(377 622) scale(.57)"/><use href="#kelp" transform="translate(866 583) scale(.53)"/>
+    <use href="#fan" stroke="#3488bf" transform="translate(689 603) scale(.62)"/>
+    <use href="#kelp" transform="translate(1383 541) scale(.94)"/>
+  </g>
+  <path fill="#1e7bbb" d="M0 528q151 12 267 67c66 32 128 37 278 20s192-15 305 0c115 22 280-47 357-42s140-67 233-49v136H0Z"/>
+  <g fill="#155d9c">
+    <use href="#kelp" transform="translate(96 596) rotate(-12)"/><use href="#kelp" transform="translate(393 661) scale(.52)"/>
+    <use href="#kelp" transform="translate(1212 604) scale(.7)"/><use href="#kelp" transform="translate(1387 580) scale(1.22)"/>
+    <path d="M0 550q103-1 225 61l214 49H0Zm1440-11c-184 14-273 113-492 121h492Z"/>
+  </g>
+  <use href="#fan" stroke="#ff8271" transform="translate(24 619) rotate(12) scale(1.24)"/>
+  <use href="#fan" stroke="#ffab6e" transform="translate(229 668) rotate(-18) scale(.65)"/>
+  <use href="#fan" stroke="#ff8a81" transform="translate(1332 650) rotate(-7) scale(1.07)"/>
+  <g fill="#113f73">
+    <use href="#rocks" transform="translate(24 620) scale(1.48)"/>
+    <use href="#rocks" transform="translate(318 672)"/>
+    <use href="#rocks" transform="translate(1431 596) scale(-1.32 1.32)"/>
+    <path d="M0 604q98-6 221 56H0Zm1440-20c-140 23-206 57-313 76h313Z"/>
+  </g>
+  <use href="#kelp" fill="#3ad5b9" transform="translate(1395 655) rotate(9) scale(.9)"/>
+  <use href="#kelp" fill="#35d9b9" transform="translate(135 644) rotate(-17) scale(.66)"/>
+  <use href="#kelp" fill="#47cfc2" transform="translate(1134 676) scale(.56)"/>
+  <path fill="#0c3662" d="M0 626q75-15 213 34H0Zm1440-12q-90-1-185 46h185Z"/>
+  </g>
+</svg>

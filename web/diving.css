@@ -1,0 +1,153 @@
+/* The home page supplies type, navigation, motion preferences and focus styles. */
+.diving { word-break: keep-all; letter-spacing: -.035em; }
+.diving section { display: block; padding-block: clamp(56px, 5.4vw, 90px); scroll-margin: 0; }
+.diving h2 { display: block; margin: 0; font-size: clamp(1.9rem, 3.05vw, 3rem); }
+h3, h4 { margin: 0; letter-spacing: -.055em; }
+button, button:hover { margin: 0; padding: 0; border: 0; background: none; color: inherit; transform: none; }
+button:active { transform: scale(.97); }
+button[aria-pressed="true"] { background: #152c4c; color: white; }
+.water { background: #a9e9f4 url("ocean.svg") center bottom / 100% 100% no-repeat; }
+.ocean {
+  display: grid;
+  grid-template-columns: 51% 49%;
+  align-items: center;
+  min-height: clamp(506px, 42vw, 680px);
+  padding-block: 32px clamp(86px, 7vw, 114px);
+}
+.opening h1 { font-family: inherit; font-size: clamp(3.25rem, 5.15vw, 5rem); line-height: 1.16; font-weight: 850; letter-spacing: -.072em; }
+.opening p { margin: 1.4rem 0 1.9rem; font-weight: 550; font-size: clamp(1.05rem, 1.45vw, 1.32rem); line-height: 1.65; letter-spacing: -.045em; }
+.bag-link { display: inline-flex; gap: 10px; align-items: center; background: var(--ink); color: white; padding: 14px 24px; border-radius: 40px; font-weight: 650; transition: background .2s; }
+.bag-link:hover { color: white; background: var(--blue); }
+.wardrobe { --suit: #273956; --hood: #253653; --hands: #253954; width: min(97%, 544px); justify-self: center; }
+.wardrobe.travel { --suit: #10283d; --hood: #13243c; --hands: white; }
+.travel-kit, .travel .local-kit { display: none; }
+.travel .travel-kit { display: inline; }
+.diver { width: 100%; overflow: visible; }
+.swimmer { animation: float 4s ease-in-out infinite; }
+.shoal { animation: drift 5s ease-in-out infinite; }
+.bubbles { animation: rise 4s ease-in-out infinite; }
+@keyframes drift { 50% { transform: translate(-7px, 5px); } }
+@keyframes rise { 50% { transform: translate(4px, -13px); opacity: .72; } }
+.outfits { display: flex; width: fit-content; margin: -1% auto 0; padding: 5px; background: #fff; border-radius: 30px; box-shadow: 0 5px 15px #145f9320; }
+.outfits button { font-size: .91rem; padding: 10px 18px; }
+button[aria-pressed="false"]:hover { background: #def5ff; color: #15395a; }
+
+/* Three trips, with a note to the instructor at the foot of each postcard. */
+.headline, .when, .teacher { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+.headline { align-items: flex-end; gap: 16px; margin-bottom: clamp(24px, 2.4vw, 36px); }
+.kicker { font: 750 .78rem/1.4 "Segoe UI", sans-serif; letter-spacing: .12em; color: #155acf; margin-bottom: 10px; }
+.aside { color: #455873; margin-top: 10px; line-height: 1.65; font-size: 1.06rem; }
+.total { color: #344661; display: flex; align-items: baseline; gap: 9px; font-weight: 600; }
+.total strong { font-size: 1.65em; color: #1756d0; margin-right: -6px; }
+.total span { color: #9cb1c1; }
+.trips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 1.8vw, 28px); }
+.trip { --gutter: clamp(19px, 1.75vw, 27px); display: flex; flex-direction: column; background: white; border-radius: 22px; box-shadow: 0 9px 32px #1b59850d, 0 0 0 1px #dce5ef; overflow: hidden; scroll-margin: 22px; }
+.postcard { width: 100%; aspect-ratio: 400 / 156; background: url("trips.svg") 0 0 / 300% 100% no-repeat; }
+#ayajin .postcard { background-position: 50% 0; }
+#semporna .postcard { background-position: 100% 0; }
+.destination .when { margin: var(--gutter) var(--gutter) 0; }
+.trip-body { padding: 0 var(--gutter) var(--gutter); display: flex; flex-direction: column; flex: 1; }
+.when { font-size: .88rem; font-weight: 600; color: #536780; font-variant-numeric: tabular-nums; letter-spacing: -.015em; }
+.when b { color: #184b9c; font-size: .82rem; padding: 4px 10px; background: #e8f4ff; border-radius: 22px; }
+.trip h3 { margin: 6px var(--gutter) 20px; font-size: clamp(1.5rem, 2vw, 1.85rem); }
+.teacher { border-top: 1px dashed #cddae4; padding-top: 18px; }
+h4 { font-size: 1.13rem; }
+.teacher a { display: inline-flex; align-items: center; gap: 5px; font: 600 .85rem/1.45 "Segoe UI", sans-serif; color: #2c5d99; letter-spacing: -.01em; }
+.teacher a:hover, .club a:hover, .log a:hover { text-decoration: underline; text-underline-offset: 4px; }
+q { color: #4c6481; font-size: .91rem; line-height: 1.6; margin-top: 7px; }
+.lessons { margin-block: 17px 21px; flex: 1; font-size: 1rem; color: #31445e; line-height: 1.73; }
+.memory { color: #534424; padding: 16px 18px; font-size: .94rem; line-height: 1.68; background: #fff6d9; border-radius: 4px 15px 15px 15px; }
+.memory strong { display: block; font-size: 1rem; color: #392e1d; margin-bottom: 3px; }
+.club { text-align: center; margin: 28px 0 48px; color: #4e627a; line-height: 1.8; }
+.club a { color: #155acf; font-weight: 700; white-space: nowrap; }
+.club a::after { content: " ↗"; font-family: "Segoe UI Symbol", sans-serif; }
+#story { scroll-margin: 20px; background: #edf8ff; border-radius: 22px; }
+summary { cursor: pointer; padding: clamp(22px, 3vw, 38px); display: grid; grid-template-columns: 1fr auto; gap: 9px 26px; align-items: center; }
+summary::-webkit-details-marker { display: none; }
+summary .kicker { margin: 0; }
+.story-title { font-size: clamp(1.21rem, 1.85vw, 1.6rem); line-height: 1.48; letter-spacing: -.055em; font-weight: 750; grid-column: 1; }
+.story-toggle { font-weight: 650; grid-area: 1 / 2 / 3 / 3; display: flex; align-items: center; gap: 12px; color: #144fb6; }
+.story-toggle::after { content: ""; width: 8px; height: 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
+details[open] .story-toggle::after { transform: translateY(2px) rotate(225deg); }
+.close-text, details[open] .open-text { display: none; }
+details[open] .close-text { display: inline; }
+.extract { width: min(85%, 655px); margin: auto; padding-block: 6px 42px; line-height: 1.88; font-size: 1.06rem; }
+.extract h3 { margin-block: 1.6em .5em; }
+.extract p + p { margin-top: 1em; }
+.extract .credit { padding-top: 16px; font-size: .85rem; color: #52687f; border-top: 1px solid #c6dae9; }
+
+/* The five-by-four sprite is shared by the inventory and its detail view. */
+#gear { background: #f1f7fd; border: 0; }
+.filters { display: flex; flex-wrap: wrap; gap: 9px; margin: 28px 0; }
+.filters button { padding: 11px 16px; font-weight: 650; font-size: .84rem; border: 1px solid #d8e3ee; letter-spacing: 0; }
+.filters button[aria-pressed="false"] { background: white; }
+.filters button:hover { border-color: #4772aa; }
+.inventory { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(12px, 1.4vw, 22px); }
+.inventory button { display: block; background: white; border-radius: 18px; padding: 14px 10px 22px; text-align: center; width: 100%; height: 100%; font-size: 1rem; font-weight: 680; box-shadow: 0 2px 5px #25487207; }
+.inventory button:hover { transform: translateY(-3px); box-shadow: 0 7px 22px #25487212; }
+.inventory small { display: block; font: 650 .69rem/1.5 "Segoe UI", sans-serif; color: #506887; letter-spacing: .065em; margin: 9px 0 3px; }
+.art { display: block; width: min(76%, 136px); aspect-ratio: 1; margin: auto; background: url("gear-icons.svg") no-repeat 0 0 / 500% 400%; }
+dialog { padding: 30px; width: min(90vw, 425px); max-height: 90dvh; border: 0; border-radius: 26px; text-align: center; color: var(--ink); box-shadow: 0 25px 100px #00173344; }
+dialog::backdrop { background: #0a1d3db0; }
+dialog .close { position: absolute; top: 14px; right: 14px; width: 40px; height: 40px; justify-content: center; font: 400 1.7rem/1 Arial, sans-serif; background: #adbfd333; }
+dialog .close:hover { background: #adbfd366; }
+dialog .art { width: min(65%, 185px); margin-bottom: 14px; }
+dialog .kicker { margin-bottom: 6px; }
+.diving dialog h2 { font-size: 1.6rem; }
+.spec { color: #5a6e84; font-size: .9rem; margin-top: 6px; }
+#item-note { font-size: 1.04rem; line-height: 1.7; margin-top: 20px; }
+#item-note strong { display: block; margin-top: 12px; }
+.legend { background: radial-gradient(circle at 50% 27%, #665126, #152039 45%); color: #fff; }
+.legend .kicker, .legend strong { color: #ffda71; }
+.legend .spec { color: #c2d4e8; }
+.diving footer { border: 0; }
+.diving footer a { letter-spacing: -.03em; font-size: .96rem; }
+
+@media (max-width: 1150px) {
+  .trip { --gutter: 18px; }
+  .teacher { align-items: flex-start; flex-direction: column; }
+  .inventory { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 940px) {
+  .opening h1 { font-size: 5.7vw; }
+  .opening p { font-size: 1.85vw; }
+  .ocean { min-height: 435px; }
+  .trips { grid-template-columns: 1fr; gap: 26px; }
+  .teacher { flex-direction: row; }
+  .inventory { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 736px) and (max-width: 940px) {
+  .trip { display: grid; grid-template-columns: 38% 1fr; gap: 26px; padding: 24px; align-items: center; }
+  .trip .postcard { border-radius: 14px; }
+  .destination .when { margin: 18px 0 0; }
+  .trip h3 { margin: 8px 0 0; }
+  .trip-body { padding: 0; }
+  .teacher { border: 0; padding: 0; }
+}
+@media (max-width: 735px) {
+  .ocean { display: flex; flex-direction: column; justify-content: center; gap: 25px; padding-block: 44px 78px; }
+  .opening { text-align: center; }
+  .opening h1 { font-size: clamp(2.6rem, 11vw, 3.6rem); }
+  .opening p { font-size: clamp(.94rem, 3.75vw, 1.06rem); margin: 16px 0 20px; }
+  .bag-link { padding: 11px 19px; font-size: .93rem; }
+  .wardrobe { width: min(97%, 375px); }
+  .outfits button { font-size: .84rem; padding: 10px 15px; }
+  .diving section { padding-block: 44px; }
+  .diving h2 { font-size: clamp(1.48rem, 6.7vw, 1.95rem); }
+  .kicker { font-size: .7rem; }
+  .aside, .total, .club, .extract { font-size: .95rem; }
+  .total strong { font-size: 1.45em; }
+  .trip { --gutter: clamp(17px, 5.4vw, 24px); width: min(100%, 475px); margin: auto; }
+  .club { margin-bottom: 29px; }
+  summary { display: block; }
+  summary > span { display: block; }
+  .story-title { margin-block: 10px 15px; }
+  .story-toggle { font-size: .91rem; }
+  .filters { gap: 7px; margin: 20px 0; }
+  .filters button { font-size: .75rem; padding: 9px 12px; }
+  .inventory { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .inventory button { font-size: .89rem; padding: 12px 8px 17px; }
+  .inventory small { font-size: .61rem; }
+  .art { width: min(88%, 124px); }
+  dialog { padding: 25px; }
+}
