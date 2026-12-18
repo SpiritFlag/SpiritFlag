@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 264" preserveAspectRatio="none">
+  <defs>
+    <g id="grass" fill="none" stroke="#52783f" stroke-width="2.4" stroke-linecap="round">
+      <path d="m0 0-5-5m10 4 1-8m4 9 6-5"/>
+    </g>
+    <g id="tuft" fill="none" stroke="#375f42" stroke-width="2.4" stroke-linecap="round">
+      <path d="M0 0q-5-12-13-15M6-1q0-15 4-20M12 0q4-10 12-13"/>
+    </g>
+    <g id="flower">
+      <path d="M0-1Q4 9 2 17M2 15q-2-7-10-6 2 6 10 6Z" stroke="#49723c" stroke-width="1.6" fill="#78a444"/>
+      <path d="M-2-4C-6-14 6-13 4-4 13-9 15 2 6 2 14 9 2 14 1 5c-6 9-14 1-6-3-11-1-6-11 3-6Z" fill="#fffef4"/>
+      <circle r="3.6" fill="#ffb924"/>
+    </g>
+    <g id="blues">
+      <path d="M0 0q0 6 3 11M8 4v6" stroke="#4e754b" stroke-width="1.5"/>
+      <ellipse cy="-1" rx="3" ry="5" transform="rotate(-14)" fill="#4b6aff"/>
+      <circle cx="9" cy="3" r="3.5" fill="#586eff"/>
+    </g>
+    <g id="shine" fill="#fff"><path d="M0-8Q1-1 6 0 1 1 0 8-1 1-6 0-1-1 0-8"/></g>
+  </defs>
+  <!-- The far coast and the little sailboat. -->
+  <path fill="#c2dfef" d="M0 104q69-45 140 6c39-12 74-1 96 8l99 19 121-6c45-6 53-28 108-20 20-17 58-23 72-19 35-21 71-52 99-52 20 0 72 40 99 45l155 67H0Z"/>
+  <path fill="#a2cfe8" d="M0 118q63-16 116 10l47 12H0Zm439 19c40-9 53-4 80-10 60-10 74-26 115-20 29-17 42-19 65-16 29 3 46 19 81 28v30H443Z"/>
+  <path fill="#8fd2f5" d="M0 139h811v125H0Z"/>
+  <path fill="#b4e7fe" d="M0 139h638l-127 13-108-6-116 7-190-9-97 9Z"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2.6">
+    <path d="M0 139h615m-564 19h56m16 9h18m22-12h44m119 1h61m-25 13h42m-124-5h34m109-15h20m-216 30h65m17-3h13m-184 9h83"/>
+  </g>
+  <g transform="translate(260 151)">
+    <path d="M0-40v39m-20 0h42L14 6h-26Z" stroke="#344a68" fill="#315486" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M-3-36Q-16-21-19-5h16ZM4-30 17-6H4Z" fill="#fff"/>
+    <path d="M-1-39h-11l11-5Z" fill="#ff6d4f"/>
+  </g>
+  <use href="#shine" x="84" y="170"/><use href="#shine" x="335" y="178"/><use href="#shine" x="216" y="160"/>
+  <!-- Slopes overlap independently from the sky so the horizon stays low. -->
+  <path fill="#a8cf92" d="M243 239C404 151 505 139 624 136s148-37 277-33l67 161Z"/>
+  <path fill="#91bf79" d="M0 154c136 15 305 77 502 82v28H0Z"/>
+  <path fill="#c4e584" d="M0 165c228-2 396 123 662 89v10H0Z"/>
+  <path fill="#b1da70" d="M0 204q88-11 186 5l208 55H0Z"/>
+  <path fill="#c3e87e" d="M125 264C450 237 769 75 1094 79c149-2 234 10 346 36v149Z"/>
+  <path fill="#b4dd67" d="M243 264c269-34 416-101 594-128 157-24 235 1 337-17 112-19 175-13 266 8v137Z"/>
+  <path fill="#a6d463" d="M434 264c119-28 194-44 285-42 136 3 260 31 424-14 98-27 196-69 297-66v122Z"/>
+  <path fill="#b3de6d" d="M873 264q344-102 567-70v70Z"/>
+  <g fill="#f1f6bd">
+    <ellipse cx="853" cy="147" rx="5" ry="1.7"/><ellipse cx="865" cy="146" rx="3" ry="1.6"/>
+    <ellipse cx="965" cy="180" rx="7" ry="2.4"/><ellipse cx="1071" cy="152" rx="4" ry="2"/>
+    <ellipse cx="736" cy="217" rx="7" ry="2"/><ellipse cx="720" cy="220" rx="4" ry="1.6"/>
+    <ellipse cx="1184" cy="212" rx="9" ry="2"/><ellipse cx="1325" cy="117" rx="4" ry="1.7"/>
+    <ellipse cx="75" cy="193" rx="7" ry="2"/><ellipse cx="91" cy="192" rx="4" ry="1.6"/>
+  </g>
+  <use href="#grass" x="34" y="188"/><use href="#grass" x="216" y="232"/>
+  <use href="#tuft" x="39" y="247"/><use href="#grass" x="354" y="244"/>
+  <use href="#grass" x="535" y="200"/><use href="#tuft" x="612" y="241"/>
+  <use href="#grass" x="738" y="164"/><use href="#grass" x="827" y="207"/>
+  <use href="#grass" x="891" y="119"/><use href="#tuft" x="985" y="227"/>
+  <use href="#grass" x="1153" y="135"/><use href="#grass" x="1240" y="187"/>
+  <use href="#tuft" x="1350" y="148"/><use href="#grass" x="1410" y="222"/>
+  <use href="#flower" transform="translate(126 215) rotate(-12) scale(.95)"/>
+  <use href="#flower" transform="translate(151 206) rotate(10) scale(.76)"/>
+  <use href="#flower" transform="translate(470 231) rotate(10) scale(.75)"/>
+  <use href="#flower" transform="translate(687 168) scale(.65)"/>
+  <use href="#flower" transform="translate(922 158) rotate(-18) scale(.86)"/>
+  <use href="#flower" transform="translate(947 150) rotate(15) scale(.65)"/>
+  <use href="#flower" transform="translate(1103 217) scale(1.15)"/>
+  <use href="#flower" transform="translate(1130 203) rotate(17) scale(.85)"/>
+  <use href="#flower" transform="translate(1311 184) rotate(14) scale(.8)"/>
+  <use href="#flower" transform="translate(1411 117) rotate(-14) scale(.65)"/>
+  <use href="#blues" x="79" y="221"/><use href="#blues" x="271" y="242"/>
+  <use href="#blues" x="563" y="218"/><use href="#blues" x="808" y="161"/>
+  <use href="#blues" x="1196" y="110"/><use href="#blues" x="1284" y="205"/>
+  <use href="#blues" x="1378" y="230"/>
+</svg>
