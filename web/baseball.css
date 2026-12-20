@@ -1,0 +1,221 @@
+/* SpiritFlag · a day in the cheering section */
+.baseball { --red: #cf243e; --midnight: #09152f; word-break: keep-all; letter-spacing: -.035em; }
+.baseball section { display: block; padding-block: 0; scroll-margin-top: 0; border: 0; }
+.baseball h2, .baseball h3 { display: block; font-weight: 850; letter-spacing: -.065em; line-height: 1.32; margin: 0; }
+.baseball h2 { font-size: clamp(2rem, 3.24vw, 3.2rem); }
+.baseball h3 { font-size: clamp(1.5rem, 2.05vw, 2.1rem); }
+figure, blockquote, dl, dd { margin: 0; }
+.baseball a:hover { color: #b01434; }
+.baseball [hidden] { display: none; }
+
+/* Day game */
+.park {
+  position: relative;
+  background: #c6ebff url("wiz-day.svg") center bottom / 100% 100% no-repeat;
+  min-height: clamp(584px, 48.5vw, 810px);
+  overflow: hidden;
+}
+.daytime { position: absolute; left: 50%; top: 47%; transform: translate(-50%, -50%); display: grid; align-items: center; grid-template-columns: 54% 46%; }
+.opener h1 { font-family: inherit; font-size: clamp(2.8rem, 5vw, 4.74rem); line-height: 1.23; font-weight: 850; letter-spacing: -.078em; }
+.opener h1 span { color: var(--red); }
+.opener em svg { width: 102%; height: .22em; left: 0; bottom: -.04em; stroke: #e93348; stroke-width: 4.3; }
+.opener p { font-size: clamp(1.1rem, 1.55vw, 1.42rem); margin-top: 1.36em; font-weight: 550; letter-spacing: -.044em; }
+#cheer { font-size: 1rem; margin: clamp(24px, 2.35vw, 34px) 0 0; padding: 14px 24px; color: white; background: var(--red); border: none; font-weight: 700; box-shadow: 0 4px 0 #99172f; }
+#cheer svg { stroke: currentColor; }
+#cheer:hover { background: #b91632; }
+#cheer:active { transform: translateY(3px); box-shadow: 0 1px 0 #99172f; }
+.cheer-zone { position: relative; }
+.fan { width: 100%; overflow: visible; }
+.singer { transform-origin: 50% 75%; animation: sing 3.4s ease-in-out infinite; }
+.music { animation: float 3s ease-in-out infinite; }
+.cheering .singer { animation: dance .57s ease-in-out infinite; }
+.cheering .music, .cheering .glints { animation: notes .57s ease-in-out infinite alternate; }
+.bat.left { transform-origin: 160px 280px; }
+.bat.right { transform-origin: 370px 280px; }
+.cheering .bat.left { animation: clap .57s ease-in-out infinite; }
+.cheering .bat.right { animation: clap .57s ease-in-out -.28s infinite; }
+.shout { position: absolute; top: 16%; right: 76%; padding: 10px 18px; border-radius: 30px; font-size: clamp(.9rem, 1.35vw, 1.1rem); background: white; border: 2.5px solid var(--ink); transform: rotate(-6deg); font-weight: 700; white-space: nowrap; }
+.shout:empty { display: none; }
+@keyframes sing { 50% { transform: translateY(-8px) rotate(2deg); } }
+@keyframes dance { 0%, 100% { transform: rotate(-5deg); } 25%, 75% { transform: translateY(-16px); } 50% { transform: rotate(5deg); } }
+@keyframes clap { 50% { transform: rotate(12deg); } }
+@keyframes notes { to { transform: translateY(-18px); } }
+
+/* First game */
+.baseball #first { width: min(84%, 1140px); padding: clamp(70px, 7vw, 110px) 0 clamp(64px, 7vw, 115px); }
+.tag { font: 750 .86rem/1.4 "Segoe UI", "Malgun Gothic", sans-serif; color: var(--red); margin-bottom: 10px; letter-spacing: .09em; }
+.admission, .prologue, .record-top { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+.admission { padding-bottom: 32px; border-bottom: 2px dashed #ced5df; }
+.date { margin-top: 14px; color: #496077; font-weight: 550; }
+.date span { margin-inline: .4em; }
+.ticket { text-align: center; border-left: 1px dashed #b4bdcb; padding: 9px 1% 9px 5%; font-size: 1.1rem; font-weight: 750; }
+.ticket i { font-family: Georgia, serif; font-size: 1rem; color: #5a667b; margin-inline: .45em; }
+.ticket b { color: var(--red); }
+.barcode { height: 38px; background: repeating-linear-gradient(to right, var(--ink) 0 2px, transparent 2px 3px, var(--ink) 3px 4px, transparent 4px 7px,var(--ink) 7px 12px,transparent 12px 14px,var(--ink) 14px 17px,transparent 17px 19px,var(--ink) 19px 20px,transparent 20px 23px); margin-top: 13px; }
+.prologue { padding: clamp(45px, 5vw, 82px) 0; }
+.prologue > div { max-width: 670px; }
+.prologue p, .innings-story article > p:not(.tag) { color: #283950; font-size: clamp(1.05rem, 1.25vw, 1.2rem); line-height: 1.85; }
+.prologue p + p, .innings-story p + p { margin-top: 1em; }
+blockquote { font-size: clamp(1.25rem, 1.8vw, 1.66rem); font-weight: 750; letter-spacing: -.055em; color: #ad1937; margin: 1em 0; line-height: 1.5; }
+.prologue figure { flex: none; width: 30%; text-align: center; }
+.snack { transform: rotate(5deg); overflow: visible; width: clamp(145px, 13vw, 195px); margin: 0 auto 10px; }
+.prologue figcaption { font-size: 1rem; font-weight: 650; line-height: 1.55; color: #314257; }
+
+/* The scoreboard stays in view as the story advances. */
+.replay { display: grid; grid-template-columns: 45% 1fr; gap: 8%; align-items: start; }
+.scorekeeper { position: sticky; top: clamp(18px, 50vh - var(--board-height, 410px) / 2, 23vh); }
+.board { color: #f7f8fa; padding: clamp(19px, 2vw, 30px); background: linear-gradient(135deg, #24354d, #142137); border: 5px solid #122038; border-radius: 15px; box-shadow: 0 5px 0 #0c162a, 0 14px 25px #1029481a, inset 0 0 0 1px #455975; }
+.board-top, .fan-club, .innings { display: flex; justify-content: space-between; align-items: center; }
+.board-top { font: 650 .86rem/1.4 "Segoe UI", sans-serif; letter-spacing: .08em; color: #d7e4ff; }
+.board-top b { color: #8495b5; }
+#inning { letter-spacing: -.02em; color: #ffd973; }
+.match { display: grid; grid-template-columns: 1fr 1fr max-content 1fr 1fr; align-items: center; margin: 16px auto 26px; text-align: center; }
+.match strong { letter-spacing: -.06em; font: 750 clamp(3rem, 5.4vw, 5.1rem)/1.12 "Consolas", monospace; color: #ffe194; text-shadow: 0 0 12px #ffbc4840; }
+.match .visitors, .match .home-team { font-weight: 850; font-size: clamp(1.03rem, 1.68vw, 1.6rem); }
+.match .home-team { color: #ff8891; font-family: "Segoe UI", sans-serif; }
+.dash { font: 400 1.85rem/1 "Consolas", monospace; color: #8093b0; }
+.board table { background: #101c30; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.board th, .board td { border: 1px solid #344258; width: 8.5%; padding: .53em 0; text-align: center; font-size: clamp(.92rem, 1.12vw, 1.05rem); letter-spacing: -.025em; }
+.board thead th { font-size: .85rem; color: #aebed6; }
+.board th:first-child { width: 15%; }
+.board td:last-child, .board th:last-child { color: #ffe194; font-weight: 700; }
+.fan-club { margin-top: 22px; font-size: .94rem; color: #c1d3ed; }
+.fan-club strong { color: #fff; font-size: 1.15rem; }
+.innings { margin: 22px 0 0; gap: 6px; justify-content: center; }
+.innings a { flex: 1; text-align: center; padding: 11px 0; font-size: .95rem; font-weight: 650; border-radius: 10px; }
+.innings [aria-current] { background: #feeaed; color: #b61c37; }
+.innings a:hover { background: #fff1f3; }
+.innings-story { border-left: 2px dashed #d7dfe8; }
+.innings-story article { padding-left: clamp(22px, 3.5vw, 52px); position: relative; scroll-margin-top: 23vh; }
+.innings-story article + article { margin-top: clamp(76px, 8vw, 128px); }
+.innings-story article::before { content: ""; position: absolute; left: -10px; top: 0; width: 12px; height: 12px; border-radius: 50%; background: white; border: 3px solid var(--red); box-shadow: 0 0 0 6px white; }
+.innings-story .tag { letter-spacing: 0; font-size: .94rem; }
+.innings-story h3 { margin-bottom: 1.28rem; }
+.clip { margin-top: 1.5rem; display: inline-flex; color: #ba233e; gap: 8px; align-items: center; font-weight: 700; flex-wrap: wrap; }
+.clip small { font-size: .85rem; color: #596273; }
+.clip:hover { text-decoration: underline; text-underline-offset: 5px; }
+
+/* The last joke, then the light fades out of the stands. */
+.baseball #career { padding: clamp(70px, 8.3vw, 136px) 0 clamp(130px, 14vw, 218px); background: linear-gradient(#fff5e7 0%, #ffd7a6 42%, #ffa393 60%, #8d679a 77%, #324577 89%, var(--midnight)); }
+.record { max-width: min(84%, 924px); background: #fffef9; color: #212d43; margin: auto; padding: clamp(30px, 4vw, 57px); border-radius: 6px; box-shadow: 0 18px 45px #47274725; transform: rotate(-1deg); }
+.record .tag { color: #58657d; }
+.record h2 { font-size: clamp(1.7rem, 3vw, 2.5rem); }
+.record-top { padding-bottom: 24px; border-bottom: 2px solid currentColor; }
+.seal { width: 77px; aspect-ratio: 1; display: grid; place-content: center; font-size: 1.06rem; text-align: center; line-height: 1.2; color: #c92a3c; border: double 5px; border-radius: 50%; font-weight: 800; transform: rotate(14deg); flex-shrink: 0; }
+.record dl > div { display: grid; grid-template-columns: 23% 44% 33%; align-items: baseline; padding: 24px 0; border-bottom: 1px dotted #9b9eab; line-height: 1.5; }
+.record dt { font-weight: 800; font-size: 1.19rem; }
+.record dd:last-child { font-size: .9rem; color: #526079; text-align: right; }
+.record b { font-weight: 700; color: #152039; margin-left: 4px; font-size: 1rem; }
+.record dl > div:last-child :is(b, dt) { color: #bc2139; }
+
+/* Night game */
+.baseball #castle { background: var(--midnight); text-align: center; padding-top: clamp(75px, 7vw, 118px); color: #e8eeff; }
+.song { margin: auto; width: var(--width); font-size: clamp(1.08rem, 1.6vw, 1.47rem); font-weight: 450; letter-spacing: -.035em; line-height: 1.95; }
+.prelude { color: #f3d39e; font-size: .92em; }
+.song h2 { font-size: clamp(3rem, 5.6vw, 5rem); color: #fff5db; margin: .28em 0 1.05em; font-family: "Batang", "Nanum Myeongjo", "AppleMyungjo", serif; font-weight: 600; letter-spacing: .025em; }
+.song p + p { margin-top: 1.8em; }
+.song .promise { margin-block: 1em 3.5em; font-weight: 650; color: #fff5da; font-size: 1.16em; }
+.song .we { color: white; font-size: 1.48em; margin-top: .4em; letter-spacing: -.05em; font-weight: 750; line-height: 1.5; }
+.night { overflow: hidden; }
+.night img { width: 100%; height: auto; }
+.night figcaption { padding: 4.5em 6% 4em; color: #d2dcf0; font-size: 1rem; line-height: 1.95; }
+.night figcaption span { display: inline-block; }
+.baseball footer { border-color: #263451; color: #b5c6e1; }
+.baseball footer a { letter-spacing: -.025em; font-size: .96rem; }
+.baseball footer a:hover { color: white; }
+.baseball { background: var(--midnight); }
+.baseball main { background: white; }
+@media (max-width: 1100px) {
+  .park { min-height: clamp(510px, 54vw, 590px); }
+  .opener h1 { font-size: 5.25vw; }
+  .baseball #first { width: 88%; }
+  .replay { gap: 6%; grid-template-columns: 46% 1fr; }
+  .record { max-width: 88%; }
+}
+@media (max-width: 950px) {
+  .board { padding: 15px; }
+  .board th, .board td, .board thead th { font-size: .81rem; }
+  .innings a { font-size: .89rem; }
+  .opener p { font-size: 1.08rem; }
+  .shout { top: 6%; }
+  .prologue figure { width: 28%; }
+  .record dl > div { grid-template-columns: 22% 45% 33%; }
+  .record dd, .record b { font-size: .93rem; }
+  .record dt { font-size: 1.06rem; }
+}
+@media (max-width: 800px) {
+  .admission { gap: 16px; }
+  .admission h2 { font-size: clamp(1.5rem, 4vw, 2rem); }
+  .ticket { font-size: 1rem; }
+  .record dl > div { display: block; padding-block: 18px; }
+  .record dt { margin-bottom: 6px; font-size: 1.15rem; }
+  .record dd:last-child { text-align: left; margin-top: 5px; }
+  .replay { display: block; }
+  .scorekeeper { top: 0; z-index: 1; padding: 12px 0; background: white; }
+  .board { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; padding: 10px 14px; border-width: 2px; box-shadow: 0 3px 0 #09152f; }
+  .board-top { display: block; font-size: .87rem; }
+  .board-top span:first-child { display: none; }
+  .fan-club { grid-area: 3 / 1 / 4 / 3; margin: 0; font-size: .83rem; }
+  .fan-club strong { font-size: .86rem; }
+  .match { grid-area: 1 / 1 / 2 / 3; width: 82%; margin: 0 0 0 auto; }
+  .match strong { font-size: 1.8rem; letter-spacing: -.045em; }
+  .match .visitors, .match .home-team { font-size: .97rem; }
+  .dash { font-size: 1.15rem; }
+  .board-top { grid-area: 1 / 1; align-self: center; }
+  .board table { grid-area: 2 / 1 / 3 / 3; width: 100%; }
+  .board th, .board td { padding-block: .25em; }
+  .innings { margin-top: 9px; }
+  .innings a { padding: 9px 0; }
+  .innings-story { margin: 24px 0 0 10px; }
+  .innings-story article { scroll-margin-top: calc(var(--board-height, 200px) + 24px); }
+  .innings-story article + article { margin-top: 64px; }
+  .innings-story article > p:not(.tag) { font-size: 1.06rem; }
+  .night img { width: 132%; margin-left: -16%; }
+}
+@media (max-width: 735px) {
+  .park { min-height: 0; background-size: auto 460px; background-position: 50% 100%; background-color: #a1dcff; }
+  .daytime { position: static; transform: none; display: flex; flex-direction: column; text-align: center; padding: 48px 0 116px; gap: 28px; }
+  .opener h1 { font-size: clamp(2.1rem, 9.3vw, 3.45rem); }
+  .opener p { font-size: clamp(.97rem, 4.1vw, 1.2rem); margin-top: 1.12em; }
+  #cheer { font-size: .96rem; padding: 11px 20px; margin: 22px auto 0; }
+  .cheer-zone { width: min(94%, 357px); }
+  .shout { right: 50%; top: -12px; transform: translateX(50%) rotate(-4deg); padding: 7px 12px; font-size: .84rem; }
+  .baseball #first { padding-block: 52px 62px; }
+  .ticket { display: none; }
+  .song { text-wrap: balance; }
+  .date { font-size: .93rem; margin-top: 10px; }
+  .admission { padding-bottom: 24px; }
+  .prologue { display: block; padding: 30px 0 34px; }
+  .prologue p, .innings-story article > p:not(.tag) { font-size: 1rem; line-height: 1.8; }
+  .prologue figure { margin-top: 30px; width: auto; }
+  .snack { width: 120px; }
+  .prologue figcaption { font-size: .95rem; }
+  .tag { font-size: .81rem; }
+  .innings-story .tag { font-size: .89rem; }
+  .innings-story h3 { margin-bottom: .9rem; }
+  .record { padding: 24px; }
+  .record-top { gap: 10px; padding-bottom: 16px; }
+  .seal { font-size: .81rem; width: 58px; }
+  .record h2 { font-size: clamp(1.2rem, 4.9vw, 1.7rem); }
+  .record dl > div { padding-block: 16px; }
+  .record dl > div:last-child { padding-bottom: 0; border: 0; }
+  .night img { width: 166%; margin-left: -33%; }
+  .night figcaption { font-size: .96rem; padding-block: 3.2em; }
+  .night figcaption span { display: block; }
+}
+@media (max-width: 410px) {
+  .opener h1 { font-size: 9.5vw; }
+  .board { padding-inline: 9px; }
+  .board-top { font-size: .77rem; }
+  .clip { font-size: .93rem; }
+  .record { padding-inline: 18px; }
+  .song { font-size: 1rem; }
+  .song .promise { font-size: 1.06rem; }
+}
+@media (max-height: 690px) and (max-width: 800px) {
+  .board table { display: none; }
+}
+@media (max-height: 500px) {
+  .scorekeeper { position: static; }
+  .innings-story article { scroll-margin-top: 20px; }
+}

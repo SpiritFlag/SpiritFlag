@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>수원에 단골 노래방이 있습니다 · SpiritFlag</title>
+  <link rel="icon" href="flag.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="baseball.css">
+  <script defer src="baseball.js"></script>
+</head>
+<body class="baseball">
+  <header class="park" id="top">
+    <nav class="wrap" aria-label="야구 이야기">
+      <a class="brand" href="index.html" aria-label="SpiritFlag 홈"><img src="flag.svg" width="36" height="36" alt=""><span>SpiritFlag</span></a>
+      <div class="links">
+        <a href="#first">첫 직관</a>
+        <a href="#career">팬 경력</a>
+        <a href="#castle">마법의 성</a>
+      </div>
+    </nav>
+    <div class="daytime wrap">
+      <div class="opener">
+        <h1>수원에 단골<br><em>노래방<svg viewBox="0 0 150 15" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11Q72-2 146 6M21 13Q93 4 130 10"/></svg></em>이 있습니다<span>.</span></h1>
+        <p>이름은 수원 KT 위즈파크입니다.</p>
+        <button id="cheer" type="button" hidden>
+          <svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l12-3v12M9 10l12-3"/><ellipse cx="5.5" cy="18" rx="3.5" ry="2.8"/><ellipse cx="17.5" cy="15" rx="3.5" ry="2.8"/></svg>
+          같이 응원하기
+        </button>
+      </div>
+      <div class="cheer-zone">
+        <svg class="fan" viewBox="0 0 548 458" fill="none" aria-hidden="true">
+          <defs>
+            <g id="stick" stroke="#152039" stroke-width="4.5" stroke-linejoin="round">
+              <rect x="-14" y="-172" width="28" height="184" rx="13" fill="#ff424e"/>
+              <path d="M-7-143v-13q0-9 7-9" stroke="#ffa89f" stroke-width="4" stroke-linecap="round"/>
+              <path fill="#fff7e8" stroke="none" d="m-12-103 16-23-2 13h9L-7-90l4-13ZM-12-34h24v6h-24Zm0-11h24v5h-24Z"/>
+              <rect x="-11" y="-21" width="22" height="45" rx="4" fill="#3c465e"/>
+            </g>
+            <path id="star" d="M0-20Q2-1 16 0 2 2 0 20-2 1-16 0-2-2 0-20Z" stroke="#17223a" stroke-width="3.8" fill="#ffcf39"/>
+            <g id="note" fill="#19253e">
+              <ellipse rx="10" ry="7" transform="rotate(-20)"/>
+              <path d="M4 0v-35Q23-23 18-10q-1-9-9-12V0Z"/>
+            </g>
+          </defs>
+          <g class="music">
+            <use href="#note" transform="translate(93 90) rotate(-18) scale(1.08)"/>
+            <use href="#note" transform="translate(428 74) rotate(22) scale(.9)"/>
+            <path d="m477 304 8-31 35 1-8 32" stroke="#152039" stroke-width="5" stroke-linejoin="round"/>
+            <path d="m483 281 34 1" stroke="#152039" stroke-width="5"/>
+            <g fill="#152039">
+              <ellipse cx="470" cy="304" rx="10" ry="7" transform="rotate(-9 470 304)"/>
+              <ellipse cx="505" cy="307" rx="10" ry="7" transform="rotate(-9 505 307)"/>
+            </g>
+          </g>
+          <g class="glints">
+            <use href="#star" transform="translate(183 36) rotate(12) scale(.83)"/>
+            <use href="#star" transform="translate(422 161) rotate(-10) scale(.85)"/>
+            <use href="#star" transform="translate(77 324) rotate(-13) scale(.97)"/>
+            <use href="#star" transform="translate(462 360) rotate(7) scale(.56)"/>
+          </g>
+          <g class="singer" stroke="#152039" stroke-linejoin="round" stroke-linecap="round" stroke-width="5.2">
+            <g transform="rotate(-8 264 239)">
+              <!-- The little ghost's tail curls out from beneath the jersey. -->
+              <path d="M177 317c-18 43-44 53-95 43-13-3-19 9-10 20 26 32 77 43 108 38q16-3 26-11c13-10 22 20 47 17 14-1 22-18 34-12 22 13 45 9 53-3q11-17-4-78Z" fill="white"/>
+              <path d="M75 375q49 40 104 21c25-12 35-6 54 5s30 1 41-5c13-8 31 20 58-21l6 30q-13 18-44 5c-23-10-23 17-47 10-17-5-25-26-46-12-35 22-105-3-126-33Z" fill="#cce0f4" stroke="none"/>
+              <g class="bat left">
+                <use href="#stick" transform="translate(116 255) rotate(-28)"/>
+                <path d="M179 256q-25 7-42-12c-16-22-46-6-35 18q17 37 60 43Z" fill="#fff"/>
+                <path d="M110 268q19 18 43 17" stroke="#d4e5f9" stroke-width="7"/>
+                <path d="M98 243c-5 7-5 16 1 24" stroke-width="3.3"/>
+              </g>
+              <g class="bat right">
+                <use href="#stick" transform="translate(427 256) rotate(35)"/>
+                <path d="M365 252q19 14 40-8c21-22 49 5 29 27-13 14-32 28-59 26Z" fill="#fff"/>
+                <path d="M379 289q31 1 51-20" stroke="#d4e5f9" stroke-width="7"/>
+                <path d="M441 274q8-7 8-18" stroke-width="3.3"/>
+              </g>
+              <!-- Black home jersey with bright red piping. -->
+              <path d="M194 233q-24 2-44 7l-23 64q11 9 40 17l-1 31q97 41 189 11l-3-48q40-5 44-17l-14-57q-26-14-57-7Z" fill="#28344b"/>
+              <path d="M171 327q134 55 178-31l3 64q-73 26-183-10Z" fill="#1a263e" stroke="none"/>
+              <path d="M157 247l-20 52q11 10 30 12m204-63 13 45q-14 9-32 12M170 343q93 37 181 10M226 270l25 27v66m33-91-33 25" stroke="#ff4b55" stroke-width="5.5"/>
+              <path d="M173 280q-8 16-6 41m181-40q5 18 4 34" stroke-width="4"/>
+              <g fill="#fff6e8" stroke="none"><circle cx="259" cy="323" r="3"/><circle cx="259" cy="344" r="3"/></g>
+              <path d="m274 306 4 18 11-14 3 14 12-20m6 4-3 16m5-24-1 1m8 6h15l-17 16h15" stroke="#fff" stroke-width="5.2"/>
+              <g class="head">
+                <path d="M137 199C140 97 198 68 263 70c82 3 119 67 113 142q-7 89-120 84c-72-2-123-31-119-97Z" fill="#fff"/>
+                <path d="M176 271q162 34 175-101l20-1q18 115-95 124-62 4-100-22" stroke="none" fill="#dbe8fa"/>
+                <g class="eyes" stroke-width="8">
+                  <path d="M181 212q9-21 24 0m66 5q15-23 26 0"/>
+                </g>
+                <path d="M219 231q14 8 38 1-2 31-22 30-16-2-16-31Z" fill="#9d303f" stroke-width="4"/>
+                <path d="M225 250q11-11 26-3-5 14-15 13-8-1-11-10Z" fill="#ff8c88" stroke="none"/>
+                <g fill="#ffa49e" stroke="none"><ellipse cx="179" cy="235" rx="15" ry="7"/><ellipse cx="301" cy="239" rx="15" ry="7"/></g>
+                <g transform="rotate(9 255 142)">
+                  <ellipse cx="259" cy="59" rx="13" ry="8" fill="#f8454f"/>
+                  <path d="M130 164C136 96 174 55 255 57c91 2 128 60 126 128l-10 4q-52-25-98-27Z" fill="#27324a"/>
+                  <path d="M256 61q64 5 80 105l42 17Q370 80 256 61Z" fill="#152039" stroke="none"/>
+                  <path d="M262 60q64 10 59 105M248 59q-74 9-81 83" stroke="#465370" stroke-width="3.4"/>
+                  <path d="M265 63q61 18 55 97" stroke-width="3"/>
+                  <path d="m213 96-3 41m27-31-24 14 23 17m22-44-2 32q-1 12 12 9m-23-26 27-2" stroke="#fff" stroke-width="10"/>
+                  <path d="m240 97 4-10 6 8-5 8Z" fill="#ff454e" stroke="none"/>
+                  <path d="M128 145q121-13 192 19-123 38-228 6-13-6-10-13 3-6 46-12Z" fill="#ef3043"/>
+                  <path d="M91 161q77 20 198 5-94 29-191 4Z" fill="#bd223a" stroke="none"/>
+                  <path d="M96 153q41-9 101-6" stroke="#ff8d82" stroke-width="4"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </svg>
+        <div class="shout" role="status"></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="first" class="wrap" aria-labelledby="first-title">
+      <div class="admission">
+        <div>
+          <p class="tag">MY FIRST GAME</p>
+          <h2 id="first-title">첫 직관에 두 번 입단했습니다.</h2>
+          <p class="date"><time datetime="2018-03-31">2018년 3월 31일 토요일</time> <span>·</span> 수원 KT 위즈파크</p>
+        </div>
+        <div class="ticket">
+          <span>두산 베어스 <i>vs</i> <b>kt wiz</b></span>
+          <div class="barcode" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="prologue">
+        <div>
+          <p>야구 좋아하는 형님들이 저를 설득하고 설득해서 드디어 야구장에 데려오셨습니다.</p>
+          <p>전광판을 구경하다가 우리 선발투수 주권 선수의 이름 옆에 적힌 ERA를 보고 물어봤습니다.</p>
+          <blockquote>“오오!! 저거 100점 넘었어요! 좋은 거죠? 잘하는 거죠?”</blockquote>
+          <p>형님들 표정 관리가 안 됩니다. ㅋㅋㅋㅋ<br>참고로 평균자책점은 낮을수록 좋답니다.</p>
+        </div>
+        <figure>
+          <svg class="snack" viewBox="0 0 218 166" fill="none" stroke="#17243c" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" aria-hidden="true">
+            <ellipse cx="102" cy="148" rx="76" ry="7" fill="#eadccf" stroke="none"/>
+            <g transform="rotate(-7 98 85)">
+              <path d="m41 69 14 66q48 14 96-1l14-67Z" fill="#ffebe0"/>
+              <path d="M44 69q0-22 21-20 12-11 27-8 20-29 35-3 11 2 16 16 13-2 20 15" fill="#e59033"/>
+              <path d="M82 56q12-18 31 5m12-10 4 3" stroke="#9c4819" stroke-width="3"/>
+              <path d="m67 52-9-19q0-11-9-13-16-3-11 11-10 12 8 15l14 21Z" fill="#fff"/>
+              <path d="M64 88C36 63 35 44 53 39c18-13 48 5 50 33l-10 15Z" fill="#ffad46"/>
+              <path d="M97 71q4-29 40-33l18-9c14-13 24-4 26 11 2 30-33 48-65 43Z" fill="#ffb545"/>
+              <path d="M135 38 154 18c-3-17 17-17 16-5q21 2 8 17l-9-1-17 12Z" fill="#fff"/>
+              <path d="m55 58 5 3m5-13 7 3m56 7 11-6m11 11 4-6M79 60l4 6" stroke="#c76325" stroke-width="4"/>
+              <path d="m45 76 13 59 19 4-8-59Zm46 5 4 60h21l1-60Zm44-2-7 60 18-3 14-62Z" fill="#f2444f" stroke="none"/>
+              <path d="M37 65q66 11 132 0l-3 15q-63 11-126 0Z" fill="#fffaf1"/>
+              <circle cx="103" cy="108" r="23" fill="#fff7e6" stroke-width="3"/>
+              <path d="m105 90-6 14-10 2 10 5 4 13 5-12 11-3-11-6Z" stroke-width="2.6" fill="#ffca4b"/>
+            </g>
+            <path d="m12 64 11 5M27 29l6 11m147 39 14-6m-17 21 18 3" stroke-width="4"/>
+            <path d="M103 6q0 14 10 15-9 2-11 14 0-11-10-14 9-2 11-15Z" fill="#f8c847" stroke-width="3"/>
+          </svg>
+          <figcaption>경기는 모르겠고 치킨이 맛있네요.<br>냠냠냠.</figcaption>
+        </figure>
+      </div>
+      <div class="replay">
+        <div class="scorekeeper">
+          <div class="board">
+            <div class="board-top"><span>SUWON <b>·</b> 2018.03.31</span><span id="inning">경기 종료</span></div>
+            <div class="match">
+              <span class="visitors">두산</span>
+              <strong id="bears-score">8</strong><span class="dash">–</span><strong id="wiz-score">20</strong>
+              <span class="home-team">kt wiz</span>
+            </div>
+            <table aria-label="2018년 3월 31일 두산과 kt의 이닝별 득점">
+              <thead><tr><th scope="col">팀</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">5</th><th scope="col">6</th><th scope="col">7</th><th scope="col">8</th><th scope="col">9</th><th scope="col">R</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">두산</th><td>4</td><td>0</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>8</td></tr>
+                <tr><th scope="row">kt</th><td>0</td><td>0</td><td>3</td><td>5</td><td>1</td><td>0</td><td>2</td><td>9</td><td>X</td><td>20</td></tr>
+              </tbody>
+            </table>
+            <div class="fan-club">나의 응원팀 <strong id="allegiance">kt wiz</strong></div>
+          </div>
+          <div class="innings" role="navigation" aria-label="이닝별 이야기">
+            <a href="#third">3회 초</a><a href="#fourth">4회 말</a><a href="#fifth">5회 말</a><a href="#final">경기 종료</a>
+          </div>
+        </div>
+        <div class="innings-story">
+          <article id="third" data-halves="5" data-team="두산 베어스">
+            <p class="tag">3회 초 &nbsp;·&nbsp; 두산 8 – 0 kt</p>
+            <h3>그래, 난 두산 팬이다.</h3>
+            <p>우리 팀이 0대8로 지고 있는데 상대편 응원석에서 너무나 익숙한 멜로디가 들려왔습니다.</p>
+            <p>어? 이게 왜 여기서 나옵니까?</p>
+            <p>두산이 제 최애곡인 <strong>「Emerald Sword」</strong>를 개사해서 팀 응원가로 쓰고 있었습니다.</p>
+            <p>야구도 저렇게 잘하는데 응원가까지 좋아??</p>
+            <p>형님들이 그렇게 공들여 야구장에 데려온 사람을 두산이 노래 한 곡으로 영입했습니다. ㅋㅋㅋㅋ</p>
+          </article>
+          <article id="fourth" data-halves="8" data-team="두산 베어스">
+            <p class="tag">4회 말 &nbsp;·&nbsp; 두산 8 – 8 kt</p>
+            <h3>어? 저 노래 이젠 알아!</h3>
+            <p>3회 말에 강백호가 스리런 홈런을 쳤답니다.</p>
+            <p>아, 그렇구나.</p>
+            <p>저는 치킨 먹고 춤추고 노래하느라 바빴습니다. 타자들이 한 바퀴 돌고 나면 아까 그 노래가 또 나옵니다.</p>
+            <p>이번에는 처음부터 따라 부를 수 있습니다. 이게 그렇게 뿌듯하더라고요.</p>
+            <p>그러는 사이에 어느새 동점이랍니다.</p>
+          </article>
+          <article id="fifth" data-halves="10" data-team="kt wiz">
+            <p class="tag">5회 말 &nbsp;·&nbsp; 두산 8 – 9 kt</p>
+            <h3>오오오오!! kt wiz!!!!!</h3>
+            <p>역전했습니다.</p>
+            <p>그리고 제 마음도 바로 꺾였습니다.</p>
+            <p>두산 베어스 팬 생활은 여기까지입니다. 짧지만 즐거웠습니다.</p>
+            <p>「Emerald Sword」는 여전히 제 최애곡입니다.</p>
+          </article>
+          <article id="final" data-halves="18" data-team="kt wiz">
+            <p class="tag">경기 종료 &nbsp;·&nbsp; 두산 8 – 20 kt</p>
+            <h3>각자의 성과가 있었습니다.</h3>
+            <p>8회 말, 로하스와 이해창이 차례로 만루홈런을 쳤습니다. KBO 리그에서 한 이닝에 만루홈런 두 개가 나온 건 이날이 처음이었습니다.</p>
+            <p>kt는 8점 차로 지던 경기를 12점 차로 이겼습니다.</p>
+            <p>그리고 저는 응원가를 몇 곡 외웠습니다.</p>
+            <a class="clip" href="https://www.youtube.com/watch?v=LPM-ApxbpNI"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="m10 7 7 5-7 5Z" fill="#fff"/></svg>그날의 만루홈런 두 방 <small>kt wiz TV</small></a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="career" aria-labelledby="career-title">
+      <div class="record">
+        <div class="record-top">
+          <div>
+            <p class="tag">FAN HISTORY</p>
+            <h2 id="career-title">프로야구 팬 경력증명서</h2>
+          </div>
+          <div class="seal" aria-hidden="true">수원<br>마법사</div>
+        </div>
+        <dl>
+          <div><dt>무소속</dt><dd>출생부터 첫 직관 3회 초까지</dd><dd>이적 사유 <b>Emerald Sword</b></dd></div>
+          <div><dt>두산 베어스</dt><dd>2018. 03. 31. &nbsp; 3회 초 ~ 5회 말</dd><dd>퇴사 사유 <b>역전당함</b></dd></div>
+          <div><dt>kt wiz</dt><dd>2018. 03. 31. &nbsp; 5회 말 ~ 현재</dd><dd><b>재직 중</b></dd></div>
+        </dl>
+      </div>
+    </section>
+    <section id="castle" aria-labelledby="castle-title">
+      <div class="song">
+        <p class="prelude">우리 kt wiz의 피와 땀과 눈물.</p>
+        <h2 id="castle-title">마법의 성</h2>
+        <p>첫 직관 때는 아는 노래가 나오면 그렇게 뿌듯했습니다.<br>지금은 그 노래를 함께 부를 수 있다는 게 참 좋습니다.</p>
+        <p>이기고 있을 때는 신이 나서 부릅니다.</p>
+        <p>지고 있을 때는<br>그래도 우리, 희망을 잃지 말자고 부릅니다.</p>
+        <p>그리고 패배가 확정되었을 때는……</p>
+        <p class="promise">우리는 너희들을 잊지 않겠다고.</p>
+        <p>이길 때나 질 때나.</p>
+        <p class="we">우리는 kt wiz다.<br>우리는 마법사다.</p>
+      </div>
+      <figure class="night">
+        <img src="wiz-night.svg" width="1440" height="800" alt="수원 야구장의 밤, 작은 불빛들 사이로 검정과 빨강 유니폼을 입은 유령이 팬들과 함께 그라운드를 바라본다.">
+        <figcaption>야구는 여전히 재미없습니다. <span>그래도 내일 또 야구장에 갑니다.</span></figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer class="wrap"><a href="index.html">SpiritFlag 홈</a><a href="#top">맨 위로</a></footer>
+</body>
+</html>

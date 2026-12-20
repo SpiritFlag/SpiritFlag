@@ -153,11 +153,11 @@ footer a { font-size: .86rem; letter-spacing: .03em; }
   :root { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
-.dive-link, .dive-links { font-weight: 650; color: #1558ce; }
-.dive-link span { margin-left: 5px; }
+.hobby-link, .dive-links { font-weight: 650; color: #1558ce; }
+.hobby-link span { margin-left: 5px; }
 .log td { padding: 1rem 0; border-bottom: 1px dashed #cdd5df; letter-spacing: -.035em; word-break: keep-all; }
 .log td:first-child { white-space: nowrap; padding-right: 14px; color: #455873; font-variant-numeric: tabular-nums; }
-.log a:hover, .dive-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.log a:hover, .hobby-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .dive-links { display: flex; gap: 24px; margin-top: 22px; }
 @media (max-width: 735px) {
   .log td, .dive-links { font-size: .87rem; }

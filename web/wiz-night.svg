@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800" fill="none">
+  <title>불빛으로 가득한 수원 야구장, 응원석에서 그라운드를 바라보는 작은 유령</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #glints use, #crow use[href="#phone"] { animation: shimmer 5.2s ease-in-out infinite; }
+      #glints use:nth-child(2n), #crow use:nth-child(2n) { animation-delay: -2.2s; }
+      #glints use:nth-child(3n), #crow use:nth-child(3n) { animation-delay: -3.7s; }
+      #glints use:nth-child(5n) { animation-duration: 7s; }
+    }
+    @keyframes shimmer { 0%, 100% { opacity: .48; } 42%, 62% { opacity: 1; } }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset=".06" stop-color="#09152f"/><stop offset=".42" stop-color="#162e5f"/>
+      <stop offset=".74" stop-color="#47568e"/><stop offset=".9" stop-color="#b77d94"/><stop offset="1" stop-color="#f2a081"/>
+    </linearGradient>
+    <linearGradient id="turf" x2="0" y2="1">
+      <stop stop-color="#2d9079"/><stop offset=".53" stop-color="#59b279"/><stop offset="1" stop-color="#26806d"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#d5f8ff" stop-opacity=".23"/><stop offset="1" stop-color="#b9e5ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#f3ffff" stop-opacity=".9"/><stop offset=".32" stop-color="#bcdeff" stop-opacity=".43"/>
+      <stop offset=".7" stop-color="#8abaff" stop-opacity=".12"/><stop offset="1" stop-color="#80bfff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gold">
+      <stop stop-color="#ffffd8"/><stop offset=".25" stop-color="#ffe898" stop-opacity=".5"/><stop offset="1" stop-color="#ffbc48" stop-opacity="0"/>
+    </radialGradient>
+    <path id="spark" d="M0-13Q1-1 10 0 1 1 0 13-1 1-10 0-1-1 0-13Z" fill="#fff3bb"/>
+    <g id="phone"><circle r="12" fill="url(#gold)"/><circle r="2" fill="#fffde6"/></g>
+    <g id="stars" stroke="#eef7ff" stroke-linecap="round">
+      <path stroke-width="2.4" d="M17 22h.1m62 82h.1m45-62h.1m51 86h.1m32-107h.1m50 34h.1m78-40h.1m94 62h.1m-85 45h.1"/>
+      <path opacity=".66" stroke-width="1.5" d="M53 66h.1m55-45h.1m44 57h.1m52 18h.1m68-99h.1m-8 105h.1m53-48h.1m57 34h.1m51-47h.1"/>
+    </g>
+    <pattern id="windows" width="40" height="38" patternUnits="userSpaceOnUse">
+      <path fill="#8ba3d0" opacity=".36" d="M5 0h3v4H5zm9 8h3v4h-3zm9-8h4v4h-4zm7 16h3v4h-3zM5 24h3v4H5zm9 8h3v4h-3zm9-8h4v4h-4z"/>
+      <path fill="#ffd689" opacity=".8" d="M5 8h3v4H5zm17 8h4v4h-4zm8 16h3v4h-3z"/>
+    </pattern>
+    <path id="town" d="M0 307V190h25v18h24v-43h28v33h20v17h25v-26h41v-24h13v-7h7v7h12v67h34v-41h32v15h47v-42h7v-9h21v9h9v37h8v-22h25v37h38v-20h23v-22h19v48h29v-16h27v-19h46v24h14v-43h30v-9h7v9h8v83h52v-48h38v-27h28v31h37v-37h19v23h17v24h16v-14h31v-24h18v-17h29v34h34v19h42v-30h24v11h17v-37h14v-20h3v20h14v42h19v-23h29v26h37v-11h21v5h26v-35h16v-13h4v13h7v30h11v-25h34v51h22v-62h36v31h35v-27h57v127Z"/>
+    <pattern id="bulbs" width="12" height="11" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="5.5" r="4.1" fill="#fff"/>
+    </pattern>
+    <g id="tower">
+      <path d="M-10 200-5 15H5l10 185Z" fill="#172d54"/>
+      <path d="M-4 23 5 46-5 69 6 92-7 116 9 141-7 166M-7 19l-6 164" stroke="#6783a6" stroke-width="2.5"/>
+      <g transform="rotate(9)">
+        <rect x="-63" y="-20" width="126" height="40" rx="4" fill="#18335a"/>
+        <rect x="-60" y="-17" width="120" height="34" fill="#80b8e7"/>
+        <rect x="-60" y="-17" width="120" height="34" fill="url(#bulbs)"/>
+        <path d="M-65 25H65" stroke="#193358" stroke-width="5"/>
+        <ellipse rx="151" ry="94" fill="url(#glow)"/>
+        <ellipse rx="198" ry="12" fill="url(#glow)"/>
+        <ellipse rx="6" ry="69" transform="rotate(-9)" fill="url(#glow)"/>
+      </g>
+    </g>
+    <pattern id="crowd" width="137" height="42" patternUnits="userSpaceOnUse">
+      <path stroke-linecap="round" stroke-width="5.4" stroke="#425c8c" d="M2 7h.1m23 5h.1m9-8h.1m19 1h.1m26 5h.1m17-6h.1m28 7h.1M13 26h.1m23-8h.1m10 9h.1m18-12h.1m14 16h.1m17-12h.1m20 8h.1m13 10h.1M27 38h.1m33-6h.1m39 6h.1"/>
+      <path stroke="#ae627d" stroke-linecap="round" stroke-width="4" d="M18 3h.1m10 23h.1m18 9h.1m28-14h.1m16-11h.1m30 8h.1m-10-13h.1"/>
+      <path stroke="#dce6fd" stroke-linecap="round" stroke-width="3.3" d="M16 13h.1m22 19h.1m8-23h.1m22 17h.1m18 10h.1m21-22h.1m23 8h.1"/>
+      <path stroke="#ffeeb0" stroke-linecap="round" stroke-width="2.8" d="M5 19h.1m22 1h.1m24 2h.1m11-19h.1m23 21h.1m11 5h.1m31-27h.1M14 36h.1m41 3h.1m56-5h.1"/>
+      <circle cx="34" cy="10" r="1.7" fill="#ffdaa0"/><circle cx="105" cy="24" r="1.6" fill="#f8efd5"/>
+    </pattern>
+    <pattern id="glints" width="237" height="111" patternUnits="userSpaceOnUse" patternTransform="skewX(-13)">
+      <use href="#phone" x="9" y="39"/><use href="#phone" x="54" y="10"/><use href="#phone" x="82" y="39"/>
+      <use href="#phone" x="127" y="70"/><use href="#phone" x="217" y="54"/><use href="#phone" x="162" y="24"/>
+      <use href="#phone" x="194" y="94"/><use href="#phone" x="33" y="83"/>
+      <use href="#spark" transform="translate(51 68) scale(.36)"/>
+    </pattern>
+    <path id="bowl" d="M0 136Q270 235 720 230T1440 136V520H0Z"/>
+    <path id="terrace" d="M0 181C305 332 1135 332 1440 181"/>
+    <path id="wall" d="M-24 528Q162 315 720 315T1464 528"/>
+    <path id="field" d="M-24 528Q162 315 720 315T1464 528V740H-24Z"/>
+    <pattern id="mowed" width="99" height="73" patternUnits="userSpaceOnUse" patternTransform="skewX(-55)">
+      <path fill="#c0ee86" opacity=".13" d="M0 0h48v73H0Z"/>
+    </pattern>
+    <path id="base" fill="#fffbe0" d="M-8 0 0-4 8 0 0 4Z"/>
+    <g id="fielder">
+      <ellipse rx="8" ry="2.4" fill="#1f5a4b" opacity=".65"/>
+      <path d="m-3 0 3-8L3 0" stroke="#e9f2fa" stroke-width="3"/>
+      <path d="M-3-6v-8h6v8Z" fill="#173153"/><circle cy="-15.5" r="2.5" fill="#ffd9b0"/>
+      <path d="M-4-16q1-6 6-3l1 3Z" fill="#ec4052"/>
+    </g>
+    <path id="bank" d="M0 444Q720 790 1440 444V800H0Z"/>
+    <g id="fan">
+      <path d="M-30 60v-22Q-27 13-8 11h16q20 2 22 27v22Z" fill="currentColor"/>
+      <circle r="19" fill="#11203d"/><path d="M-18-6Q-10-25 9-16" stroke="#476695" stroke-width="3"/>
+    </g>
+    <g id="crow">
+      <use href="#fan" color="#263b68" x="10" y="14"/>
+      <use href="#fan" color="#702b54" x="59" y="6"/>
+      <use href="#fan" color="#253660" x="116" y="9"/>
+      <use href="#fan" color="#192c51" x="155" y="22"/>
+      <use href="#fan" color="#182b51" x="201" y="11"/>
+      <use href="#fan" color="#223a67" x="252" y="19"/>
+      <path d="m43 42-21-44 6-3 26 32M75 42 92-7l-7-2-21 34m51 21 28-50-6-3-35 38m109 3 17-53h-7l-23 41" fill="#162847"/>
+      <use href="#phone" x="25" y="-5"/><use href="#phone" x="90" y="-8"/><use href="#phone" x="138" y="-6"/><use href="#phone" x="225" y="-20"/>
+    </g>
+  </defs>
+
+  <!-- The last streak of daylight over the city. -->
+  <path d="M0 0h1440v280H0Z" fill="url(#sky)"/>
+  <use href="#stars" x="30" y="50"/><use href="#stars" x="503" y="28"/>
+  <use href="#stars" x="964" y="42"/>
+  <use href="#spark" transform="translate(307 79) scale(.63)"/><use href="#spark" transform="translate(804 105) scale(.47)"/>
+  <use href="#spark" transform="translate(1152 64) scale(.62)"/>
+  <path d="M0 228Q189 132 286 196C431 144 488 194 563 209q126-64 212-21 35 5 102-25 74-31 186 44 146-96 377-16v101H0Z" fill="#343e6c"/>
+  <use href="#town" fill="#213359"/><use href="#town" fill="url(#windows)"/>
+  <g fill="#ff7971"><circle cx="1085" cy="139" r="2"/><circle cx="328" cy="155" r="2"/><circle cx="1214" cy="154" r="2"/></g>
+  <use href="#tower" transform="translate(194 108)"/><use href="#tower" transform="translate(1246 108) scale(-1 1)"/>
+  <use href="#tower" transform="translate(469 156) scale(.57)"/><use href="#tower" transform="translate(971 156) scale(-.57 .57)"/>
+  <use href="#bowl" fill="#1b2d55"/><use href="#bowl" fill="url(#crowd)"/>
+  <use href="#bowl" fill="url(#glints)"/>
+  <path d="M0 136Q270 235 720 230T1440 136" stroke="#101d3c" stroke-width="14"/>
+  <path d="M0 136Q270 235 720 230T1440 136" stroke="#9ab7da" stroke-width="3"/>
+  <use href="#terrace" stroke="#111f40" stroke-width="18"/><use href="#terrace" stroke="#b44763" stroke-width="7"/>
+  <use href="#terrace" stroke="#ffdcb2" stroke-width="3" stroke-dasharray="5 8 25 7 6 17 32 68"/>
+  <path d="m192 124 72 273h386L216 124m1032 0-72 273H790l434-273M470 168l20 128h190L485 168m485 0-20 128H760l195-128" fill="url(#beam)"/>
+  <!-- Outfield video board and the SpiritFlag glint. -->
+  <rect x="606" y="164" width="228" height="102" rx="6" fill="#101c39"/>
+  <rect x="614" y="172" width="212" height="82" rx="2" fill="#3655a4"/>
+  <path d="m614 228 88-56h20l-108 70Zm47 26 134-82h31v24l-96 58Z" fill="#284787"/>
+  <path d="M614 244h212v10H614Z" fill="#f65761"/>
+  <path d="M708 181q3 22 23 24-20 2-23 27-3-25-23-27 20-2 23-24Zm29 1q1 10 11 11-10 1-11 12-1-11-11-12 10-1 11-11Z" fill="#fff7e5"/>
+  <path d="M626 218h32m-32-10h22m-22-10h39m108 20h39m-25-10h25m-36-10h36" stroke="#b6d6ff" stroke-width="3"/>
+  <use href="#field" fill="url(#turf)"/><use href="#field" fill="url(#mowed)"/>
+  <use href="#wall" stroke="#162d4e" stroke-width="35"/><use href="#wall" stroke="#91afc4" stroke-width="10" stroke-dasharray="43 26 19 5 24 52 32 27 16 39"/>
+  <use href="#wall" transform="translate(0 -17)" stroke="#ffd781" stroke-width="3.5"/>
+  <use href="#wall" transform="translate(0 22)" stroke="#a9705f" stroke-width="12"/>
+  <path d="M253 391v-124m934 124v-124" stroke="#ffdc68" stroke-width="4"/>
+  <!-- A diamond seen from the home stands. -->
+  <g transform="translate(0 -19)">
+  <path d="M720 550 510 482Q720 348 930 482Z" fill="#c4845e"/>
+  <path d="m720 542-149-55q149-76 298 0Z" fill="#db996a"/>
+  <path d="M720 530 594 487 720 445 846 487Z" fill="#58ab70"/>
+  <ellipse cx="720" cy="486" rx="26" ry="10" fill="#d99a69"/>
+  <path d="M252 409 720 550l468-141" stroke="#fffee1" stroke-width="3.5"/>
+  <ellipse cx="720" cy="550" rx="37" ry="14" fill="#d99a6c"/>
+  <use href="#base" x="720" y="550"/><use href="#base" x="551" y="492"/>
+  <use href="#base" x="720" y="437"/><use href="#base" x="889" y="492"/>
+  <use href="#fielder" x="718" y="490"/><use href="#fielder" x="555" y="482"/><use href="#fielder" x="875" y="485"/>
+  <use href="#fielder" x="606" y="436"/><use href="#fielder" x="795" y="442"/>
+  <use href="#fielder" transform="translate(720 379) scale(.83)"/><use href="#fielder" transform="translate(431 407) scale(.83)"/>
+  <use href="#fielder" transform="translate(1009 407) scale(.83)"/>
+  <use href="#fielder" transform="translate(731 557) scale(1.1)"/>
+  <path d="M705 547v-14m0 8-8-11" stroke="#ffebdf" stroke-width="6" stroke-linecap="round"/>
+  <path d="m699 534-6-12" stroke="#fcce86" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="705" cy="531" r="4" fill="#b62745"/>
+  </g>
+  <!-- Rows of phone lights along the curve of the home stands. -->
+  <use href="#bank" fill="#243966"/><use href="#bank" fill="url(#crowd)"/>
+  <use href="#bank" fill="url(#glints)"/>
+  <path d="M0 444Q720 790 1440 444" stroke="#0d203f" stroke-width="14"/>
+  <path d="M0 440Q720 786 1440 440" stroke="#7292b4" stroke-width="3"/>
+  <path d="M0 513Q720 834 1440 513V800H0Z" fill="#142749"/>
+  <g>
+    <use href="#crow" transform="translate(-27 457) rotate(22) scale(.77)"/>
+    <use href="#crow" transform="translate(158 535) rotate(17) scale(.72)"/>
+    <use href="#crow" transform="translate(344 590) rotate(9) scale(.76)"/>
+    <use href="#crow" transform="translate(514 621) rotate(5) scale(.72)"/>
+    <use href="#crow" transform="translate(1470 456) rotate(-22) scale(-.79 .79)"/>
+    <use href="#crow" transform="translate(1284 536) rotate(-17) scale(-.72 .72)"/>
+    <use href="#crow" transform="translate(1096 590) rotate(-9) scale(-.76 .76)"/>
+    <use href="#crow" transform="translate(922 621) rotate(-5) scale(-.72 .72)"/>
+    <use href="#crow" transform="translate(-53 474) rotate(22) scale(1.12)"/>
+    <use href="#crow" transform="translate(192 591) rotate(14) scale(1.03)"/>
+    <use href="#crow" transform="translate(452 646) rotate(6) scale(1.07)"/>
+    <use href="#crow" transform="translate(1479 487) rotate(-22) scale(-1.13 1.13)"/>
+    <use href="#crow" transform="translate(1224 598) rotate(-14) scale(-1.03 1.03)"/>
+    <use href="#crow" transform="translate(971 652) rotate(-6) scale(-1.07 1.07)"/>
+  </g>
+  <path d="M0 557Q720 883 1440 557V800H0Z" fill="#0a1631"/>
+  <path d="M0 560Q720 886 1440 560" stroke="#35537e" stroke-width="8"/>
+  <g>
+    <use href="#crow" transform="translate(-17 560) rotate(20) scale(1.58)"/>
+    <use href="#crow" transform="translate(1457 562) rotate(-20) scale(-1.58 1.58)"/>
+    <use href="#crow" transform="translate(329 677) rotate(9) scale(1.39)"/>
+    <use href="#crow" transform="translate(1111 679) rotate(-9) scale(-1.39 1.39)"/>
+    <use href="#fan" transform="translate(29 650) scale(3.8)" color="#121e3c"/>
+    <use href="#fan" transform="translate(186 713) scale(3.7)" color="#0b1734"/>
+    <use href="#fan" transform="translate(323 740) scale(3.2)" color="#14254a"/>
+    <use href="#fan" transform="translate(1411 650) scale(3.8)" color="#121e3c"/>
+    <use href="#fan" transform="translate(1254 722) scale(3.7)" color="#0b1734"/>
+    <use href="#fan" transform="translate(1117 740) scale(3.2)" color="#14254a"/>
+  </g>
+  <g fill="#101e3e" stroke="#0b1835" stroke-width="5" stroke-linejoin="round">
+    <path d="M359 801q-5-50 60-64c-51-67 58-128 71-43q4 29-25 44 57 13 56 63Z"/>
+    <path d="M929 801q-1-51 56-64c-51-67 58-128 71-43q4 29-25 44 61 12 61 63Z"/>
+    <path d="M483 801q1-45 54-47-68-78 17-100 67-3 47 72l-21 28q55 10 55 47Z"/>
+    <path d="M817 801q2-36 47-47-61-59-1-92 39-15 65 16 27 42-19 77 48 2 52 46Z"/>
+  </g>
+  <path d="M514 704q-6-51 44-54 46-1 54 54l-10 3q-44-8-91 4l-16-1 19-6ZM948 701q22-62 64-53 43 9 49 53-64-10-113 0Z" fill="#b43050"/>
+  <path d="M527 667q26-27 64-3m250 22q24-43 71-19m60 0q34-32 68-1" stroke="#f19d91" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(398 633) rotate(-7)">
+    <path d="M-3 118-12 5 7 4 19 116" fill="#13274b"/>
+    <rect x="-15" y="-19" width="29" height="48" rx="6" fill="#152847" stroke="#6281a7" stroke-width="2"/>
+    <use href="#phone" transform="translate(4 -9) scale(3.2)"/>
+  </g>
+  <g transform="translate(1222 578) rotate(10)">
+    <path d="M-2 150-12 5 7 4 23 142" fill="#14244a"/>
+    <rect x="-15" y="-19" width="29" height="48" rx="6" fill="#152847" stroke="#6281a7" stroke-width="2"/>
+    <use href="#phone" transform="translate(4 -9) scale(3.2)"/>
+  </g>
+
+  <!-- A quiet little spectator in a home cap and a piped jersey. -->
+  <g transform="translate(0 -6)" stroke="#09152f" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5">
+    <path d="M646 667q3-68 81-70 70 4 67 76l-7 65q8 32 46 26 15-1 9 10-14 22-53 20-18 0-32-8c-15-8-22 22-44 1-11-10-18 13-36 6-9-5-13-10-20-9-13 3-19-5-16-15l7-45Z" fill="#f9fcff"/>
+    <path d="M653 687Q680 716 755 693L745 753Q775 789 831 771q-19 25-71 11-9-2-22 6-11 5-21-5-9-6-19 1-15 10-27-1l-24-6 10-65Z" fill="#c9e0ff" stroke="none"/>
+    <path d="M648 710q-18-3-27-16c-11-13-22-3-17 11q7 22 38 27m137-25q21-3 28-20c9-13 24-9 20 9q-5 23-37 34" fill="#fff"/>
+    <path d="M651 690q68 22 138-1l19 15-13 31-10-6 5 32q-60 19-146 3l3-34-11 5-14-31Z" fill="#192742"/>
+    <path d="M658 692q62 26 124 0m-140 37-12-28m160 28 11-30m-155 58q86 16 142-2" stroke="#fc4159" stroke-width="5"/>
+    <path d="M667 700q-17 7-19 25m119-25q17 3 18 23" stroke="#9ab3dc" stroke-width="2.5"/>
+    <path d="M702 719v28m14-21-13 11 14 10m12-29v21q0 10 10 7m-16-19h15" stroke="#fff" stroke-width="5"/>
+    <path d="M712 578q0-11 10-10t11 10" fill="#fb5960"/>
+    <path d="M638 652q-1-75 82-76 80-1 81 78-87 14-163-2Z" fill="#263759"/>
+    <path d="M717 581q-49 9-56 63l-17 2q4-61 73-65Z" fill="#54739c" stroke="none"/>
+    <path d="M721 581q38 19 41 71m-40-71q-36 18-42 70" stroke="#101f3d" stroke-width="3"/>
+    <path d="M697 655q4-28 24-28 18 0 23 28" fill="#e7f4ff"/>
+    <path d="M638 646q75 8 162 1l2 10q-79 10-166-1Z" fill="#ee3d55"/>
+    <path d="M708 654h24" stroke="#ffd493" stroke-width="3"/>
+    <path d="M652 632q6-28 32-39" stroke="#93b3da" stroke-width="3"/>
+  </g>
+</svg>

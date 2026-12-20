@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 674" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#a1dcff"/><stop offset=".57" stop-color="#e1f6ff"/><stop offset=".87" stop-color="#fff2cf"/>
+    </linearGradient>
+    <linearGradient id="field" x2="0" y2="1">
+      <stop stop-color="#8cce71"/><stop offset="1" stop-color="#41ad71"/>
+    </linearGradient>
+    <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#fff5db"/><stop offset="1" stop-color="#cbe8f7"/></linearGradient>
+    <g id="cloud" fill="#fff">
+      <path d="M0 65q4-17 32-15c6-27 45-36 66-19C107-4 174-19 194 33q20-11 39 4 8 6 10 14c20-2 42 4 45 14Z"/>
+      <path d="M67 61q5-6 26-6 11-17 36-7 9-17 37-15 23 2 29 15 25-3 38 13Z" fill="#e7f5ff"/>
+    </g>
+    <g id="pole">
+      <path d="M-7-3-4-198H4L7-3Z" fill="#638bb0"/>
+      <path d="M-4-3-2-198H1V-3Z" fill="#eff8fc"/>
+      <path d="m0-149-29-54M0-149l29-54M-6-20H6m-11-18H6m-11-17H6m-11-18H6m-11-18H6m-11-18H6" stroke="#638bb0" stroke-width="3"/>
+      <g transform="rotate(6 0 -217)">
+        <rect x="-49" y="-244" width="98" height="49" rx="4" fill="#587eaa"/>
+        <rect x="-46" y="-241" width="92" height="43" rx="3" fill="#c3ddef"/>
+        <path d="M-54-193H52v5H-54z" fill="#48709d"/>
+        <g fill="#fffeec">
+          <g id="lights"><circle cx="-36" cy="-234" r="5.6"/><circle cx="-22" cy="-234" r="5.6"/><circle cx="-7" cy="-234" r="5.6"/><circle cx="8" cy="-234" r="5.6"/><circle cx="23" cy="-234" r="5.6"/><circle cx="37" cy="-234" r="5.6"/></g>
+          <use href="#lights" y="14"/><use href="#lights" y="28"/>
+        </g>
+      </g>
+    </g>
+    <g id="flag">
+      <path d="M0 0v-50" stroke="#547595" stroke-width="3"/>
+      <path d="M1-49q13-4 23 0t22-2v21q-9 6-23 2T1-28Z"/>
+    </g>
+    <pattern id="stands" width="73" height="21" patternUnits="userSpaceOnUse">
+      <path fill="#718ead" d="M0 0h73v21H0z"/>
+      <path stroke="#496584" stroke-width="5" d="M0 8h73M0 18h73"/>
+      <path stroke="#fff5e2" d="M2 3h6m24 0h11m15 1h6M11 14h6m10 0h4m18-1h5" stroke-width="5" stroke-linecap="round"/>
+      <path stroke="#ff8478" d="M12 4h5m28-1h6m17-1h3M1 14h5m31 0h5m23-1h4" stroke-width="6" stroke-linecap="round"/>
+      <path stroke="#243959" d="M22 4h5M19 14h4m36-1h1" stroke-width="6" stroke-linecap="round"/>
+      <circle fill="#ffd87c" cx="55" cy="4" r="3"/><circle fill="#b6e6ff" cx="45" cy="14" r="2"/>
+    </pattern>
+    <g id="apartments">
+      <path fill="#a6cadf" d="M0 0v-61h20v5h10v-31h25v-5h17v6h7v48h17v-26h20v4h9v-38h22v11h6v52h30v-20h27V0Z"/>
+      <path fill="#c4e0ea" d="M0 0v-61h14V0zm30 0v-87h16V0zm25 0v-92h12V0zm41 0v-64h11V0zm29 0v-98h15V0z"/>
+      <path stroke="#f5f2db" d="M3-50h8m-8 8h8m24-33h7m17-5h4m66-7h7m-7 8h7m-7 8h7" stroke-width="3"/>
+    </g>
+    <g id="nearSeats">
+      <path d="M-5 8Q-6-5 6-6h57q11 0 12 11l5 49H4Z" fill="#811f44" stroke="#602e49" stroke-width="3"/>
+      <path d="M-4 12Q-5-1 6-1h57q11 0 12 11l5 44H4Z" fill="#eb454f"/>
+      <path d="M2 13Q1 3 10 3h46" stroke="#ff8881" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="bleacher">
+      <use href="#nearSeats" transform="translate(0 610) rotate(11)"/>
+      <use href="#nearSeats" transform="translate(88 627) rotate(9)"/>
+      <use href="#nearSeats" transform="translate(177 642) rotate(8)"/>
+      <use href="#nearSeats" transform="translate(266 655) rotate(6)"/>
+      <use href="#nearSeats" transform="translate(355 666) rotate(5)"/>
+      <use href="#nearSeats" transform="translate(-47 646) rotate(11) scale(1.18)"/>
+      <use href="#nearSeats" transform="translate(53 663) rotate(10) scale(1.18)"/>
+    </g>
+  </defs>
+  <rect width="1440" height="674" fill="url(#sky)"/>
+  <use href="#cloud" transform="translate(-150 103) scale(.92)"/>
+  <use href="#cloud" transform="translate(561 116) scale(.54)" opacity=".74"/>
+  <use href="#cloud" transform="translate(1154 101) scale(1.22)"/>
+  <use href="#cloud" transform="translate(459 381) scale(1.25)" opacity=".85"/>
+  <use href="#cloud" transform="translate(1142 298) scale(.86)"/>
+  <path d="M49 196h78m17 0h18m453-24h83m538 31h78m11 0h18M1 299h46m498 60h65m32 0h7" stroke="white" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  <path fill="#b7deeb" d="M0 463q159-39 230-6t186 1q135-56 224-35t214 36q137-15 227-53t193 12q72 29 166-7v137H0Z"/>
+  <use href="#apartments" transform="translate(72 523) scale(1 .7)"/>
+  <use href="#apartments" transform="translate(520 525) scale(.9 .8)"/>
+  <use href="#apartments" transform="translate(788 531) scale(1 .84)"/>
+  <use href="#apartments" transform="translate(1108 497) scale(.93)"/>
+  <use href="#pole" transform="translate(32 507) scale(.86)"/>
+  <use href="#pole" transform="translate(747 525) scale(-.62 .62)"/>
+  <use href="#pole" transform="translate(1357 452) scale(-1.03 1.03)"/>
+  <path d="M0 452Q186 508 729 504T1440 447V640H0Z" fill="#84b8b0"/>
+  <g fill="#e6334e">
+    <use href="#flag" transform="translate(418 520) scale(.66)"/>
+    <use href="#flag" transform="translate(470 522) scale(.66)" fill="#375993"/>
+    <use href="#flag" transform="translate(524 524) scale(.66)"/>
+    <use href="#flag" transform="translate(579 523) scale(.66)" fill="#375993"/>
+    <use href="#flag" transform="translate(1159 490) scale(.82)"/>
+    <use href="#flag" transform="translate(1228 480) scale(.82)" fill="#375993"/>
+    <use href="#flag" transform="translate(1297 465) scale(.82)"/>
+  </g>
+  <!-- Stands, concourse and the outfield wall. -->
+  <path d="M-4 443C271 550 1167 554 1444 426V605H-4Z" fill="url(#stands)" stroke="#4a7397" stroke-width="6"/>
+  <path d="M-4 451C271 558 1167 562 1444 434" stroke="#fffbe8" stroke-width="7"/>
+  <path d="M-4 469C271 577 1167 583 1444 452" stroke="#365579" stroke-width="10"/>
+  <path d="M-4 469C271 577 1167 583 1444 452" stroke="#f3f5e7" stroke-width="3"/>
+  <path d="M46 472 86 545m101-38 33 61m152-34 14 36m191-27 4 34m732-87-47 61m-158-26-23 41m-196-22-7 35" stroke="#9cbed0" stroke-width="9"/>
+  <path d="M-2 505Q200 594 704 575T1442 486V675H-2Z" fill="#1c4261"/>
+  <path d="M-2 505Q200 594 704 575T1442 486" stroke="#ffcb5a" stroke-width="5"/>
+  <path d="M-2 523Q200 612 704 593T1442 504V675H-2Z" fill="url(#field)"/>
+  <path d="M49 545q58 16 100 23l318 107H308Zm242 39 113 9 171 82h-94Zm229 10 101 1 38 80h-57Zm241-3 111-5-103 89H714Zm249-15 114-12-223 111H798Zm295-36 108-32-270 167H953Z" fill="#90d478" opacity=".67"/>
+  <path d="M137 562 720 673l620-119" stroke="white" stroke-width="2.5" opacity=".8"/>
+  <path d="M720 603c67-1 176 19 211 38l-211 48-217-48c46-21 166-38 217-38Z" fill="#e5a56c"/>
+  <path d="m720 613 167 28-167 32-168-32Z" fill="#74c371" stroke="#fff6d9" stroke-width="2"/>
+  <ellipse cx="720" cy="640" rx="25" ry="6" fill="#e8ab77"/>
+  <path d="M713 639h14m-14-26h14m-184 28h15m321 0h15" stroke="#ffffeb" stroke-width="4"/>
+  <use href="#bleacher"/><use href="#bleacher" transform="translate(1440 0) scale(-1 1)"/>
+</svg>
