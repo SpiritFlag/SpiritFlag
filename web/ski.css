@@ -1,0 +1,174 @@
+/* SpiritFlag · 레인보우 파라다이스 */
+.ski { --winter: #1756be; word-break: keep-all; overflow-wrap: anywhere; letter-spacing: -.036em; }
+.ski [hidden] { display: none; }
+.snow-art { position: absolute; overflow: hidden; }
+.ski h2, .ski h3 { display: block; line-height: 1.3; letter-spacing: -.065em; margin: 0; font-weight: 850; text-wrap: balance; }
+.ski h2 { font-size: clamp(2rem, 3.2vw, 3.2rem); }
+.ski h3 { font-size: clamp(1.65rem, 2.45vw, 2.35rem); margin-bottom: .85em; }
+.ski section { display: block; border: 0; }
+.label { font-size: .96rem; font-weight: 750; color: var(--winter); margin-bottom: .7rem; }
+.ski figure { margin: 0; }
+
+/* 정상과 슬로프 */
+.ski header {
+  position: relative;
+  background: #ade0ff url("ski-mountain.svg") center bottom / 100% 100% no-repeat;
+  min-height: clamp(580px, 53.5vw, 835px);
+  overflow: hidden;
+}
+.summit {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 54% 46%;
+  position: absolute;
+  top: 47%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.headline h1 { font-family: inherit; font-weight: 850; font-size: clamp(2.5rem, 5.05vw, 4.68rem); line-height: 1.25; letter-spacing: -.069em; }
+.headline p { font-size: clamp(1.13rem, 1.65vw, 1.55rem); font-weight: 600; line-height: 1.6; margin-top: 1.4em; }
+#ride { background: #fff; border-color: #8baecb; min-height: 46px; }
+#ride:hover { border-color: var(--blue); }
+#ride svg { stroke: #d72438; }
+.slope { position: relative; margin-top: 12%; }
+.slope > svg { width: 100%; overflow: visible; }
+.slope .speech { right: 4%; bottom: 86%; transform: rotate(5deg); }
+.uphill, .riding .downhill { display: none; }
+.riding .uphill { display: block; animation: ride-up .7s ease-out; }
+.carving .downhill { animation: carve .75s ease-out; }
+@keyframes ride-up { from { transform: translate(-22%, 4%); opacity: 0; } }
+@keyframes carve {
+  from { transform: translate(70%, -15%) rotate(9deg); opacity: .3; }
+  65% { transform: translate(-6%, 2%) rotate(-7deg); }
+}
+.ski #rainbow { display: grid; grid-template-columns: 42% 1fr; gap: 5%; }
+#favorite { font-size: clamp(1.7rem, 2.75vw, 2.55rem); }
+.reasons, .entry { font-size: clamp(1.02rem, 1.3vw, 1.22rem); line-height: 1.78; }
+.reasons p + p, .entry p + p { margin-top: .94em; }
+.reasons strong, .entry strong { font-weight: 750; }
+
+/* 시즌권을 선택하면 그 겨울의 유령과 이야기를 함께 보여 준다. */
+#seasons { background: #eff7ff; scroll-margin-top: 0; }
+.years {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: clamp(6px, 1vw, 16px);
+  padding-top: 2rem;
+}
+.years a {
+  color: #2a4a78;
+  border: 1px solid #c8def6;
+  text-align: center;
+  font: 800 clamp(1.12rem, 2vw, 1.9rem)/1.15 "Segoe UI", sans-serif;
+  padding: .6em 0;
+  background: #fff;
+  border-radius: 12px;
+  letter-spacing: -.03em;
+  position: relative;
+  transition: background .2s, transform .2s;
+}
+.years a:hover { transform: translateY(-3px); border-color: var(--winter); }
+.years a[aria-current] { background: var(--winter); color: white; border-color: var(--winter); }
+.years span { display: block; font-size: .88rem; margin-top: .32rem; font-weight: 600; }
+#seasons article {
+  display: grid;
+  grid-template-columns: 39% 1fr;
+  gap: 6%;
+  margin-top: clamp(34px, 4vw, 64px);
+  scroll-margin-top: 11rem;
+}
+#seasons article[hidden] { display: none; }
+.portrait { text-align: center; align-self: start; }
+.portrait svg { width: 100%; max-width: 420px; margin: 0 auto; }
+.portrait figcaption { font-size: .96rem; color: #365079; line-height: 1.55; font-weight: 600; }
+.portrait button { background: white; font-size: .9rem; margin: 1rem auto 0; min-height: 42px; }
+.green { --coat: #13a969; --bib: white; }
+.old { --shine: 0; --trim: #9eb4cb; --lens: url(#smoke); }
+.rental { --ski: #779ab9; }
+.green.changed { --pads: 1; }
+.big:not(.changed) { --fit: 1.2; }
+.entry a { color: var(--winter); text-decoration: underline; text-underline-offset: .2em; }
+.entry .next-winter { display: inline-block; font-size: .96rem; margin-top: 1.25rem; padding-block: .6rem; font-weight: 700; text-decoration: none; }
+.entry .next-winter:hover { text-decoration: underline; }
+.entry aside { margin-top: 1.3em; border-left: 3px solid #87b7fa; padding-left: 1em; color: #123e8f; font-weight: 650; }
+.entry small { display: block; color: #425b78; font-weight: 500; margin-top: .3em; font-size: .85rem; }
+
+/* 장비 사진 대신 한 장의 로컬 SVG에 그린 4 × 2 그림을 쓴다. */
+.locker {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px clamp(12px, 2vw, 34px);
+  align-items: start;
+  margin-top: 2.7rem;
+}
+.locker details { border-top: 1px solid var(--line); }
+.locker summary { position: relative; cursor: pointer; list-style: none; }
+.locker summary::-webkit-details-marker { display: none; }
+.locker summary::after {
+  position: absolute;
+  top: 14px;
+  right: 2px;
+  content: "+";
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  background: #eaf3ff;
+  border-radius: 50%;
+  font: 600 1.15rem/1 sans-serif;
+  color: var(--winter);
+}
+.locker summary:hover::after, .locker details[open] summary::after { color: white; background: var(--winter); }
+.locker details[open] summary::after { content: "−"; }
+.equipment {
+  display: block;
+  width: min(77%, 196px);
+  aspect-ratio: 8 / 7;
+  margin: 20px auto;
+  background: url("ski-kit.svg") no-repeat;
+  background-size: 400% 200%;
+  transition: transform .2s;
+}
+.locker summary:hover .equipment { transform: rotate(-3deg); }
+.locker strong { display: block; font-size: 1.16rem; }
+.model { display: block; margin-top: .3rem; color: #495b72; font: 600 .88rem/1.5 "Segoe UI", sans-serif; }
+.locker p { line-height: 1.7; margin-top: .78rem; font-size: .97rem; }
+.locker p b { color: var(--winter); display: block; font-size: .88rem; }
+.inventory { margin-top: 3.2rem; text-align: center; font-size: 1.1rem; font-weight: 650; line-height: 1.75; }
+.inventory b { margin-right: .5em; color: var(--winter); }
+
+@media (max-width: 1000px) {
+  .ski #rainbow { grid-template-columns: 36% 1fr; }
+  .locker { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 6%; }
+  .portrait figcaption { font-size: .88rem; }
+  .slope .speech { font-size: .84rem; bottom: 90%; }
+}
+@media (max-width: 735px) {
+  .ski header { background-size: auto min(126vw, 660px); }
+  .summit { position: static; transform: none; display: block; text-align: center; padding: 42px 0 11vw; }
+  .headline h1 { font-size: clamp(1.9rem, 9.45vw, 3.2rem); }
+  .headline p { margin-top: 1.12em; font-size: 1.08rem; }
+  #ride { margin-top: 18px; min-height: 43px; }
+  .slope { width: min(94%, 410px); margin: 24px auto 0; }
+  .slope .speech { right: -2%; bottom: 87%; }
+  .ski #rainbow { display: block; }
+  .reasons { margin-top: 1.3rem; }
+  .ski h2 { font-size: 1.85rem; }
+  .ski h3 { font-size: 1.52rem; }
+  .label { font-size: .86rem; }
+  .years { grid-template-columns: repeat(3, 1fr); padding-top: 1.3rem; gap: 8px; }
+  .years a { padding: 10px 0; border-radius: 9px; }
+  .years span { font-size: .76rem; }
+  #seasons article { display: block; margin-top: 1.2rem; scroll-margin-top: 10.5rem; }
+  .portrait svg { width: min(65%, 245px); }
+  .ski .portrait { margin-bottom: 1.6rem; }
+  .entry { font-size: 1rem; }
+  .equipment { margin: 26px auto 12px; }
+  .locker { margin-top: 1.75rem; }
+  .locker strong { font-size: 1rem; }
+  .model { font-size: .79rem; }
+  .locker summary::after { top: 7px; width: 21px; height: 21px; font-size: 1rem; }
+  .locker p { font-size: .9rem; }
+  .inventory { font-size: .98rem; }
+  .inventory span { display: block; }
+}

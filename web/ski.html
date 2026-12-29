@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>물을 좋아합니다. 얼어도 좋아합니다. · SpiritFlag</title>
+  <link rel="icon" href="flag.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="ski.css">
+  <script src="ski.js" defer></script>
+</head>
+<body class="ski">
+  <svg class="snow-art" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="mirror" x1="0" y1="0" x2="0.95" y2="0.25">
+        <stop stop-color="#ea8133"/><stop offset=".46" stop-color="#ffce43"/><stop offset=".75" stop-color="#ffdf63"/><stop offset="1" stop-color="#86d9bd"/>
+      </linearGradient>
+      <linearGradient id="smoke" x1="0" y1="0" x2="0.8" y2="1">
+        <stop stop-color="#324563"/><stop offset="1" stop-color="#84a4c7"/>
+      </linearGradient>
+      <path id="spark" d="M0-20Q3-2 16 0 2 2 0 20-2 1-16 0-2-2 0-20Z" stroke="#122341" stroke-width="3.8" fill="#ffda54"/>
+      <g id="ski-face" stroke="#12213a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+        <path fill="#fff" d="M156 159q-18 104 104 110c95 5 138-34 129-132Z"/>
+        <path fill="#c5dff4" stroke="none" d="M220 261q147 4 144-91l22-10q7 126-166 101Z"/>
+        <g fill="#ff9e96" stroke="none">
+          <ellipse cx="189" cy="218" rx="15" ry="7"/><ellipse cx="304" cy="224" rx="16" ry="7"/>
+        </g>
+        <path d="M222 218q20 8 43 1c-3 35-40 36-43-1Z" fill="#9e3440" stroke-width="4.5"/>
+        <path d="M231 236q13-12 26-2-12 19-26 2Z" fill="#ff8089" stroke="none"/>
+        <!-- The little flag on the helmet matches the one on the homepage. -->
+        <path d="M149 153C142 71 196 26 268 26c90-1 135 60 129 144l-22 22-16-45Z" fill="#222d45"/>
+        <path d="M276 29c74 10 86 80 86 126l32 10c3-62-16-125-118-136Z" fill="#131f37" stroke="none"/>
+        <g stroke="#566783" stroke-width="4">
+          <path d="m211 65 13 13m17-19 6 14M327 76l13-8m-32-5 9-6"/>
+        </g>
+        <path d="M176 99q12-36 52-49m-60 66 2-5" stroke="#fff" opacity="var(--shine, .72)" stroke-width="8"/>
+        <path d="M263 95V60m2 1q12-7 28 0l-2 15q-15-5-26 1" fill="#fff" stroke="#fff" stroke-width="3.3"/>
+        <path d="M278 61q0 6 6 7-5 0-7 6-1-5-6-6 6-1 7-7" fill="#ef4650" stroke="none"/>
+        <path d="M344 125h51l-3 46-49 9Z" fill="#465977"/>
+        <path d="M359 136h30m-32 10h25" stroke="#9aabc0" stroke-width="3.4"/>
+        <path d="M364 179q-1-18 17-19t18 20l-3 30q-2 16-16 16t-18-12Z" fill="#34415d"/>
+        <path d="M137 128c-2-23 24-30 114-30 80 0 109 9 111 35 3 65-8 79-56 79-36 0-40-23-59-23-16 0-21 20-56 17-46-4-49-16-54-78Z" fill="#344363"/>
+        <path d="M147 130c0-19 26-22 100-22 80 0 101 8 103 25 5 59-12 69-44 68-32-1-32-21-59-22-21-1-28 19-56 17-33-2-42-11-44-66Z" fill="var(--lens, url(#mirror))" stroke-width="4"/>
+        <g fill="#fff" stroke="none" opacity=".45">
+          <path d="m152 132q0-14 49-18l-44 48Zm26 55 46-74 12-1-48 77Z"/>
+          <path d="m270 179 42-63 14 3-47 65Z" opacity=".65"/>
+        </g>
+        <path d="M157 172l23-15 18 10 36-19 35 14 39-24 39 14q-1 46-41 46c-23-1-31-23-59-23-23 0-27 19-54 17q-31 0-36-20" fill="#a14c29" opacity=".25" stroke="none"/>
+        <path d="M187 160q10-19 22 0m66 0q11-19 22 0" stroke-width="7"/>
+        <path d="M256 117q40 0 60 6" stroke="#fff" stroke-width="4" opacity=".85"/>
+      </g>
+      <g id="ski-board" stroke="#11233e" stroke-width="5" stroke-linejoin="round">
+        <path d="M1-9q8-10 23 2 9 9 34 8h336q13 0 9 11l-3 5H51Q14 16 1-9Z" fill="var(--ski, #ef3948)"/>
+        <path d="M26 6h75m228 4h62" stroke="#13243d" stroke-width="6"/>
+        <path d="M65 6h24m27 2h30" stroke="#fff" stroke-width="3"/>
+      </g>
+      <g id="ski-boot" stroke="#10223c" stroke-width="5" stroke-linejoin="round">
+        <path d="M-23-52h51L22-4h-79q-6-14 8-19l23-6Z" fill="#344461"/>
+        <path d="M-22-37h25m-28 11H0" stroke-width="5" stroke="#c6e4f3"/>
+        <path d="M-61-7q-5 0-4 8h95l-2-10Z" fill="#111e34"/>
+      </g>
+      <g id="skier" fill="none" stroke="#12213a" stroke-width="5.3" stroke-linejoin="round" stroke-linecap="round">
+        <g stroke="none" fill="#fff">
+          <path d="M292 409q121 17 224-92l-19 42 26-9-24 34 29 5q-72 51-204 43Z"/>
+          <circle cx="491" cy="306" r="8"/><circle cx="520" cy="280" r="4"/><circle cx="532" cy="324" r="10"/>
+        </g>
+        <ellipse cx="270" cy="435" rx="210" ry="19" fill="#9ac4ec" stroke="none" opacity=".47" transform="rotate(-6 270 435)"/>
+        <use href="#ski-board" transform="translate(36 408) rotate(-6)"/>
+        <use href="#ski-boot" transform="translate(217 389) rotate(-6)"/>
+        <use href="#ski-board" transform="translate(90 441) rotate(-6)"/>
+        <use href="#ski-boot" transform="translate(322 417) rotate(-6)"/>
+        <path d="M220 302q-53 13-34 56l2 10 61-3 16-20 16 46 67-2q17-48-8-82Z" fill="#253856"/>
+        <path d="M334 337q16 11 12 47h-18l-15-34Zm-148 0q-3 5 3 22h19l4-32Z" fill="var(--coat, #f23846)" stroke="none"/>
+        <!-- Ghost tail, then the striped poles and mittens. -->
+        <path d="M317 274q60 53 113 13 18-16 15 6-13 53-95 59l-32-9Z" fill="#fff"/>
+        <path d="M337 336q68 4 100-36-25 45-89 48Z" fill="#bdddfc" stroke="none"/>
+        <path d="M131 271 52 396m370-97 97 91" stroke-width="8"/>
+        <path d="m108 308-16 24m362-3 19 18" stroke="#fa535a" stroke-width="8"/>
+        <path d="m54 378 18 10m424-1 15-16" stroke-width="7"/>
+        <g style="transform-origin: 254px 291px; transform: scale(var(--fit, 1))">
+          <path d="M215 209q-47-20-75 32l-21 27 39 26 39-22Zm122 15q47 2 70 49l14 30-39 21-41-35Z" fill="var(--coat, #ef3646)"/>
+          <path d="m164 224 32 37-21 18-37-35Zm199 35 28-3 15 20-41 17Z" fill="#233651" stroke="none"/>
+          <path d="M128 245q-25 0-19 25l13 18q14 17 34 2l4-15q-5-13-16-13l-4-17Zm253 57q-1 25 20 30l21-3q17-6 16-23-6-27-25-24Z" fill="#2d405d"/>
+          <path d="m120 270 9 11m6-14 7 9m259 33 14-10m-8 19 15-11" stroke="var(--trim, #ff5b5b)" stroke-width="4"/>
+          <path d="M193 230q-25 60-13 102 6 9 26 4 8 25 32 14 14-9 24 3 9 11 25 5 15-12 24-4 23 15 43-9l2-85-45-41Z" fill="var(--coat, #f43147)"/>
+          <path d="M182 285q-4 27 2 44l37-6 2-65Zm92-20 29 85q15-5 23 5 12 2 25-10l-1-81Z" fill="#253851" stroke="none"/>
+          <path d="m199 289 54-37 39 85-55 8-30-13Z" fill="var(--bib, #e62840)" stroke="none"/>
+          <path d="m229 253-6 95m-22-54-1 17m122-29 9 27" stroke-width="4"/>
+          <path d="m307 282 8 20m-2-22 8 20" stroke="white" stroke-width="3.4"/>
+          <path d="M289 288q1 10 10 11-9 1-10 11-2-10-10-11 9-2 10-11Z" fill="#ffe292" stroke="none"/>
+          <g opacity="var(--pads, 0)" fill="#384155" stroke="#131e32" stroke-width="4">
+            <path d="m189 256 43-14 86 7 22 60-49 42-71-8-31-31Z"/>
+            <path d="m208 274 44 22 60-22-35 52h-39Z" fill="#222a38"/>
+            <path d="m220 297 35 15 42-14m-66 18 24 12 34-11" stroke="#788698"/>
+            <path d="m185 327 40-4 6 30-35 9Z m92 14 49 1 15 35-57 6Z"/>
+          </g>
+        </g>
+        <use href="#ski-face" transform="translate(65 -52) rotate(11)"/>
+      </g>
+      <g id="cabin" stroke="#14233b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 102 546 8" stroke-width="8"/>
+        <path d="m202 67 116-20-48 46v54" fill="none" stroke-width="15"/>
+        <path d="m202 67 116-20-48 46v54" fill="none" stroke-width="5" stroke="#91aac9"/>
+        <circle cx="204" cy="66" r="11" fill="#52668a"/><circle cx="317" cy="47" r="11" fill="#52668a"/>
+        <path d="M171 142q105-22 202 0 26 5 28 41H139q1-35 32-41Z" fill="#e73246"/>
+        <path d="M184 140q70-16 170-1" stroke="#fff" stroke-width="11"/>
+        <path d="M144 169Q266 158 393 169q44 53 31 169l-307 1q-12-102 27-170Z" fill="#294566"/>
+        <path d="M153 183q112-10 230 0 26 44 25 126H133q-4-70 20-126Z" fill="#aae4fa" stroke-width="4"/>
+        <use href="#ski-face" transform="translate(113 182) scale(.55)"/>
+        <path d="m327 300 16-48q10-18 15-8l-1 10q12-27 23-8 7 19-14 57Z" fill="#263957" stroke-width="4"/>
+        <path d="M118 308q151 11 305 0l-19 77q-7 29-34 29H171q-27 0-34-29Z" fill="#fc424d"/>
+        <path d="M146 378q1 23 30 25h189q20 0 27-25Z" fill="#d0233a" stroke="none"/>
+        <path d="M123 334h298m-272 85h248" stroke-width="11"/>
+        <path d="m163 208-17 55m36-67-10 31" stroke="#fff" stroke-width="9"/>
+        <path d="M254 392v-42q18 7 41-1v24q-26 6-41 0" stroke="#fff" stroke-width="4" fill="#fff"/>
+        <use href="#spark" x="65" y="272"/><use href="#spark" x="464" y="180"/>
+      </g>
+      <g id="off-duty" stroke="#16263c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M139 348Q175 312 155 222C125 84 294 29 362 133Q392 172 388 234q-8 84 46 106-41 60-102 32-42 38-76-1-80 32-117-23Z" fill="#fff"/>
+        <path d="M254 91q-26-20-23-42 28 30 63 34" fill="#fff"/>
+        <path d="M347 126q45 61 15 148l19 29q-16-25-3-78 6-63-31-99" fill="#cee5fc" stroke="none"/>
+        <g stroke="none" fill="#ffaea2"><ellipse cx="197" cy="224" rx="19" ry="9"/><ellipse cx="328" cy="224" rx="19" ry="9"/></g>
+      </g>
+      <g id="box" stroke="#14233b" stroke-width="6" stroke-linejoin="round">
+        <rect width="158" height="125" fill="#ffc575" rx="6"/>
+        <path d="M113 2v121" fill="none" stroke-width="4"/>
+        <path d="M32 3h34v42l-9-6-9 8-9-8-7 6Z" stroke="none" fill="#ffe9ab"/>
+        <path d="M27 80v26m-8-15 8-11 8 11m16-11v26m-8-15 8-11 8 11" fill="none" stroke-width="4"/>
+      </g>
+      <g id="moving" stroke="#14233b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="282" cy="407" rx="233" ry="22" fill="#cfe5fc" stroke="none"/>
+        <use href="#box" x="345" y="139"/>
+        <use href="#off-duty"/>
+        <path d="m195 178 29 11-28 9m134-18-29 10 28 8m-84 41q13-13 27-1" fill="none"/>
+        <use href="#box" x="361" y="266"/>
+        <path d="M186 297q-32-11-30 18t56 25m71-29q37-13 37 5t-38 24" fill="#fff"/>
+        <path d="M92 270h184q18 0 18 13l31 124H114L82 285q-3-15 10-15Z" fill="#8da4c4"/>
+        <path d="M103 406h251" stroke-width="17"/>
+        <path d="M114 402h193" stroke="#e4f5ff"/>
+        <use href="#spark" x="199" y="337"/>
+        <path d="M120 176 83 159m58-15-28-29m1 95-46-1" stroke="#224de8" stroke-width="9"/>
+      </g>
+      <g id="snooze" stroke="#14233b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="275" cy="401" rx="242" ry="26" fill="#cfe5fc" stroke="none"/>
+        <path d="M70 296q-6-32 23-36h175v97H98q-42-2-28-61Z" fill="#ffc559"/>
+        <g transform="translate(-26 46) rotate(-16 254 215)">
+          <use href="#off-duty"/>
+          <path d="M189 188q18 24 37 1m67-2q18 24 36 1" fill="none"/>
+          <ellipse cx="259" cy="222" rx="11" ry="14" fill="#fa8d8a" stroke-width="4"/>
+        </g>
+        <path d="M61 352q-13-45 32-49 44-6 95 13l227-1v79H83q-37-13-22-42Z" fill="#f8fbff"/>
+        <path d="M131 397q4-113 141-137 198-30 206 126l-10 11Z" fill="#376eef"/>
+        <path d="M125 395q11-140 214-144l5 32q-173 18-176 115Z" fill="#83c9ff"/>
+        <path d="M190 300q-30-17-48 10-10 11 3 18l8 3q1 22 25 6t12-37Z" fill="#fff"/>
+        <use href="#spark" x="225" y="365"/><use href="#spark" x="313" y="324"/>
+        <path d="M370 99h28l-28 29h28m26-85h50l-50 48h50" fill="none" stroke="#2554c8" stroke-width="10"/>
+        <g id="alarm">
+          <path d="m376 254 91 147m0-147-94 147" stroke-width="11"/>
+          <path d="M348 285q-13-40 36-47l12 9-43 47Zm147 0q12-40-35-47l-12 9 42 47Z" fill="#f54248"/>
+          <circle cx="422" cy="330" r="68" fill="#f54248"/>
+          <circle cx="422" cy="330" r="51" fill="#fff"/>
+          <path d="M422 298v33l25 9" stroke-width="8" fill="none"/>
+        </g>
+      </g>
+    </defs>
+  </svg>
+  <header id="top">
+    <nav class="wrap" aria-label="스키 이야기">
+      <a class="brand" href="index.html" aria-label="SpiritFlag 홈"><img src="flag.svg" width="36" height="36" alt=""><span>SpiritFlag</span></a>
+      <div class="links">
+        <a href="#rainbow">레인파라</a>
+        <a href="#seasons">여섯 겨울</a>
+        <a href="#gear">장비 변천사</a>
+      </div>
+    </nav>
+    <div class="summit wrap">
+      <div class="headline">
+        <h1>물을 좋아합니다.<br><em>얼어도<svg viewBox="0 0 150 15" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11Q72-2 146 6M21 13Q93 4 130 10"/></svg></em> 좋아합니다<span>.</span></h1>
+        <p>겨울엔 용평에 갑니다.<br>레인보우 파라다이스 타러요.</p>
+        <button id="ride" type="button" hidden>
+          <svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 6 23 2M12 5v4"/><rect x="4" y="9" width="16" height="12" rx="4"/><path d="M4 16h16m-8 0V9"/></svg>
+          <span>곤돌라 타기</span>
+        </button>
+      </div>
+      <div class="slope">
+        <svg class="downhill" viewBox="0 0 550 480" role="img" aria-label="붉은 스키복을 입은 유령이 설원을 달린다."><use href="#skier"/></svg>
+        <svg class="uphill" viewBox="0 0 550 480" role="img" aria-label="빨간 곤돌라 안에서 유령이 손을 흔든다."><use href="#cabin"/></svg>
+        <span class="speech" role="status"></span>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="wrap" id="rainbow" aria-labelledby="favorite">
+      <div>
+        <p class="label">용평리조트 · 지금은 모나 용평</p>
+        <h2 id="favorite">왜 맨날 레인파라냐고요?</h2>
+      </div>
+      <div class="reasons">
+        <p>일단 깁니다. 한참을 내려왔는데 아직도 내려갈 데가 남아 있습니다. 굽이굽이 돌아가는 재미도 있고, 경치도 좋고, 그렇다고 코스가 그리 험하지도 않습니다.</p>
+        <p>그리고 올라갈 때는 곤돌라를 탑니다.<br><strong>안 춥거든요. ㅋㅋㅋㅋ</strong></p>
+        <p>숙박은요? 숙박비 아깝잖아요. 늘 당일치기입니다.</p>
+      </div>
+    </section>
+    <section id="seasons" aria-labelledby="winters">
+      <div class="wrap">
+        <p class="label">2021 — 2027</p>
+        <h2 id="winters">여섯 번의 겨울</h2>
+        <nav class="years" aria-label="시즌별 이야기">
+          <a href="#winter-2122">21/22<span>첫 시즌권</span></a>
+          <a href="#winter-2223">22/23<span>내 스키</span></a>
+          <a href="#winter-2324">23/24<span>보호대</span></a>
+          <a href="#winter-2425">24/25<span>새 스키복</span></a>
+          <a href="#winter-2526">25/26<span>한 해 쉬기</span></a>
+          <a href="#winter-2627">26/27<span>FA 복귀</span></a>
+        </nav>
+        <article id="winter-2122" aria-labelledby="title-2122">
+          <figure class="portrait green old rental">
+            <svg viewBox="0 0 550 480" role="img" aria-label="초록색 스키복에 무광 바이저 헬멧을 쓰고 렌탈 스키를 타는 유령"><use href="#skier"/></svg>
+            <figcaption>X3 · 용평과 휘닉스파크</figcaption>
+          </figure>
+          <div class="entry">
+            <p class="label">21/22 시즌 · 첫 시즌권</p>
+            <h3 id="title-2122">렌탈숍에 제 장비가 있었습니다.</h3>
+            <p>어릴 때 강습을 받은 기억은 있습니다. 그러다 2021년 3월 1일, 겨울을 그냥 보내기 아쉬워 지산에서 오전에 잠깐 타봤습니다. 어? 생각보다 잘 타지네? 초급 몇 번 타고 중급도 탔습니다. 상급은 무서웠습니다. ㅋㅋㅋㅋ</p>
+            <p>스키는 늘 타고 싶었지만 본격적으로 시작하자니 좀 부담스러웠습니다. 그해 가을 네이버에 X3 시즌권 광고가 뜨더군요. <strong>20대의 마지막 할인 찬스.</strong> 딱 막차에 걸린 제가 이걸 어떻게 참습니까. 일단 결제했습니다.</p>
+            <p>휘팍도 종종 갔는데 레인파라에 꽂히고 나니 코스가 짧게 느껴졌습니다. 결국 매주, 혹은 격주로 용평까지 운전해 가서 문 닫을 때까지 탔습니다. 그때는 그나마 건강(?)했습니다.</p>
+            <p>매번 같은 렌탈숍에 예약했더니 나중에는 들어가면 부츠랑 플레이트를 다 준비해 놓고 한마디만 하시더라고요.</p>
+            <p><strong>“여기요~”</strong> ㅋㅋㅋㅋ</p>
+            <aside>그러고 보니 하이원은 아직까지도 한 번을 안 갔네요.</aside>
+          </div>
+        </article>
+        <article id="winter-2223" aria-labelledby="title-2223">
+          <figure class="portrait green old">
+            <svg viewBox="0 0 550 480" role="img" aria-label="빨강과 검정이 섞인 내 스키를 처음 신은 유령"><use href="#skier"/></svg>
+            <figcaption>시즌권은 아마 X4+ · 주로 용평, 가끔 지산</figcaption>
+          </figure>
+          <div class="entry">
+            <p class="label">22/23 시즌 · 내 스키</p>
+            <h3 id="title-2223">보관함은 결제하셨는데 왜 안 오세요?</h3>
+            <p>2022년 4월에 가입한 <a href="https://cafe.naver.com/highski">곰돌이 스키·스노보드 동호회</a>에서 이번 시즌부터 활동했습니다. 11월에는 드디어 봄내스포츠에서 제 스키랑 부츠까지 맞췄습니다. 올해는 작년보다 많이 타보겠다고요.</p>
+            <p>그런데 너무 바빠서 해가 바뀌도록 출격을 못 했습니다. 오죽하면 용평에서 보관함까지 결제해 놓고 왜 안 오냐고 전화가 왔겠습니까. ㅠㅠ</p>
+            <p>1월 10일에 쓴 카페 글을 보니 다음 날 반차 내고 지산 간다고 아주 신났더군요. 막상 시동이 걸리니 제법 많이 탔습니다. 하이원, 웰팍, 오크밸리 중에 어디를 가봤느냐고요? 한 군데도 안 갔습니다. 또 용평이요. 레인파라 쌩쌩~</p>
+            <p>시즌 막판엔 지산에서 혼자 뒤로 자빠져 머리를 꽁 했습니다. 첫해에 산 무광 바이저 헬멧이 잘 버텨준 덕에 지금도 이렇게 잘 살고 있습니다. <strong>헬멧, 소중합니다.</strong></p>
+          </div>
+        </article>
+        <article id="winter-2324" aria-labelledby="title-2324">
+          <figure class="portrait green">
+            <svg viewBox="0 0 550 480" role="img" aria-label="유광 검정 헬멧과 금빛 미러 고글을 갖춘 초록 스키복 유령"><use href="#skier"/></svg>
+            <figcaption>용평 단독 시즌권 + 지산 시즌권</figcaption>
+            <button type="button" data-alternate="스키복 덮기" hidden>보호대 들여다보기</button>
+          </figure>
+          <div class="entry">
+            <p class="label">23/24 시즌 · 보호대</p>
+            <h3 id="title-2324">시즌 종료를 결정한 건 바지 지퍼였습니다.</h3>
+            <p>연초에 동호회 혜택으로 용평 단독 시즌권을 판다는 걸 알았습니다. 어차피 용평만 가는데 잘됐다 싶어 신청했습니다. 아, 가까운 지산도 샀습니다.</p>
+            <p>헬멧을 바꾸고 고글도 따로 샀습니다. 스키복 안에는 오토바이용 상하체 보호대까지 입었습니다. 좀 찌뿌둥해서 가벼운 걸로 바꿨는데 무릎 보호대랑 부츠가 기가 막히게 딱 맞았습니다. 서로 간섭이 하나도 없었거든요.</p>
+            <p>가을에 직장을 옮기고 일이 바빠서 지난 시즌만큼 자주 못 간 게 영 아쉬웠습니다. 삼일절 연휴에 용평 한 번 더 가려고 스키복을 꺼내 입었는데…</p>
+            <p><strong>바지 지퍼가 안 잠깁니다.</strong></p>
+            <aside>그냥 안가야겠다 하고 접었습니다 ㅠㅠ 살을 빼야지요 ㅠㅠ<small>2024.03.02 · 곰돌이 카페 「아쉽지만 시즌 종료..」</small></aside>
+          </div>
+        </article>
+        <article id="winter-2425" aria-labelledby="title-2425">
+          <figure class="portrait big">
+            <svg viewBox="0 0 550 480" role="img" aria-label="빨간색과 남색으로 바뀐 두 번째 스키복을 입은 유령"><use href="#skier"/></svg>
+            <figcaption>용평 단독 시즌권</figcaption>
+            <button type="button" data-alternate="XL 다시 입기" hidden>L로 교환하기</button>
+          </figure>
+          <div class="entry">
+            <p class="label">24/25 시즌 · 새 스키복</p>
+            <h3 id="title-2425">3월에는 살을 빼겠다고 했습니다.</h3>
+            <p>그리고 넉 달 뒤인 7월 5일, 곰돌이 카페에 글을 하나 썼습니다.</p>
+            <p><strong>「스키복 사고싶네요」</strong></p>
+            <p>마음에 든 카브 신상은 95만 원. 시즌 전에 사려고 매달 돈을 모으고 있었습니다만, 역시 90만 원대와 70만 원대의 차이는 컸습니다. 9월에 다른 모델을 71만 2천 원에 샀습니다.</p>
+            <p>이번엔 넉넉하게 XL로 주문했습니다. 너무 큽니다. 결국 L로 타협했습니다. ㅋㅋㅋㅋ</p>
+            <p>지산은 빼고 용평 시즌권만 샀습니다. 그런데 평일에 쓸 연차가 없고, 어렵게 주말에 가면 사람에 치여서 힘들고. 새 옷 장만해 놓고 정작 몇 번 못 갔습니다.</p>
+          </div>
+        </article>
+        <article id="winter-2526" aria-labelledby="title-2526">
+          <figure class="portrait">
+            <svg viewBox="0 0 550 480" role="img" aria-label="이삿짐 상자 사이에서 노트북을 붙잡은 유령"><use href="#moving"/></svg>
+            <figcaption>한 시즌 휴식</figcaption>
+          </figure>
+          <div class="entry">
+            <p class="label">25/26 시즌 · 한 해 쉬기</p>
+            <h3 id="title-2526">이번 겨울은 눈 딱 감고 쉬어 가기로 했습니다.</h3>
+            <p>회사 일로 바빠 죽겠는데 무슨 스키입니까. ㅋㅋㅋㅋ</p>
+            <p>이사 준비까지 겹쳐서 이래저래 정신이 없었습니다. 꽤 힘든 시기였는데, 막상 이번 시즌은 스키를 포기하자고 마음먹고 나니 그냥 담담하더라고요.</p>
+          </div>
+        </article>
+        <article id="winter-2627" aria-labelledby="title-2627">
+          <figure class="portrait">
+            <svg viewBox="0 0 550 480" role="img" aria-label="알람시계 옆에서 파란 이불을 덮고 자는 유령"><use href="#snooze"/></svg>
+            <figcaption>2026.12.29 · 첫 출격 전날…이었으면 좋겠습니다</figcaption>
+          </figure>
+          <div class="entry">
+            <p class="label">26/27 시즌 · FA 복귀</p>
+            <h3 id="title-2627">기상 문제로 첫 출격을 미뤘습니다.</h3>
+            <p>봄에 일단 용평 시즌권 신청은 해뒀습니다. 그런데 11월에 퇴직을 하게 됐습니다.</p>
+            <p><strong>아싸! 구입해도 되겠다!</strong></p>
+            <p>이제 평일에 스키 타러 가겠다고 연차를 아껴둘 필요도 없습니다. 참, 이번 시즌은 FA 거지라서 <strong>장비 보급은 없습니다.</strong> ㅋㅋㅋㅋ</p>
+            <p>그렇게 벼르고 벼르던 첫 출격이 바로 오늘이었습니다. 그런데 기상에 문제가 좀 있었습니다.</p>
+            <p>기상(氣象)이요? 제 기상(起床)이요. <strong>늦잠 잤습니다.</strong> ㅋㅋㅋㅋ</p>
+            <aside>스읍… 내일 가려고요.<small>12월 30일 · 첫 출격 예정</small></aside>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap" id="gear" aria-labelledby="shelf">
+      <p class="label">장비 변천사</p>
+      <h2 id="shelf">일단 스키복 한 벌만 사려고 했습니다.</h2>
+      <div class="locker">
+        <details>
+          <summary>
+            <span class="equipment" style="background-position: 0% 0%" aria-hidden="true"></span>
+            <strong>첫 스키복</strong>
+            <span class="model">CARVE CPM21B NGE</span>
+          </summary>
+          <p><b>2021. 10.</b>부츠랑 플레이트는 빌려도 옷은 매번 사이즈 찾기도 귀찮고 디자인도 영 마음에 안 들었습니다. 그래서 첫해엔 소소하게 스키복 한 벌만 샀습니다. 초록, 남색, 흰색이 섞인 M 사이즈입니다.</p>
+        </details>
+        <details>
+          <summary>
+            <span class="equipment" style="background-position: 33.3333% 0%" aria-hidden="true"></span>
+            <strong>첫 헬멧</strong>
+            <span class="model">무광 블랙 바이저</span>
+          </summary>
+          <p><b>21/22 시즌</b>그리고 헬멧도 사야지요. 브랜드는 이제 주문 내역이 안 보여서 모르겠습니다. 지산에서 뒤로 꽈당 했을 때 제 머리를 지켜준 고마운 녀석입니다.</p>
+        </details>
+        <details>
+          <summary>
+            <span class="equipment" style="background-position: 66.6667% 0%" aria-hidden="true"></span>
+            <strong>장갑의 진화</strong>
+            <span class="model">LUDIS · 가죽 → 레이싱</span>
+          </summary>
+          <p><b>2022. 2. → 2023. 11.</b>처음엔 만 원짜리 장갑도 괜찮았습니다. 그런데 자꾸 멋쟁이들 장갑이 눈에 들어오더라고요. 루디스 가죽 오지장갑을 거쳐 보호대가 붙은 LGM4012까지 왔습니다. 같이 산 LGU4733 이너 장갑이 14,400원. 맨 처음 장갑보다 비쌉니다.</p>
+        </details>
+        <details>
+          <summary>
+            <span class="equipment" style="background-position: 100% 0%" aria-hidden="true"></span>
+            <strong>첫 개인 장비</strong>
+            <span class="model">ELAN EXPLORE 6</span>
+          </summary>
+          <p><b>2022. 11.</b>봄내스포츠에서 맞춘 빨강과 검정의 168cm 플레이트와 검은 부츠입니다. 이제 진짜 제 장비가 생겼습니다. 렌탈숍에서 “여기요~” 하실 일도 없어졌네요.</p>
+        </details>
+        <details>
+          <summary>
+            <span class="equipment" style="background-position: 0% 100%" aria-hidden="true"></span>
+            <strong>두 번째 헬멧과 고글</strong>
+            <span class="model">BRIKO 헬멧 · TIDAL 고글</span>
+          </summary>
+          <p><b>2023. 11.</b>이번엔 유광 블랙이 당겼습니다. 브리코 MAMMOTH EPP Shiny Black에 곰돌이 동호회 공동구매로 산 타이달 미러 고글을 따로 썼습니다.</p>
+        </details>
+        <details>
+          <summary>
+            <span class="equipment" style="background-position: 33.3333% 100%" aria-hidden="true"></span>
+            <strong>스키복 안의 비밀</strong>
+            <span class="model">오토바이용 상하체 보호대</span>
+          </summary>
+          <p><b>2023. 11.</b>검정에 빨간 테두리가 들어간 오토바이용 보호대를 스키복 안에 입었습니다. 넥가드도 세트에 들어 있었습니다. 아, 넥가드는 안 했습니다. ㅋㅋㅋㅋ</p>
+        </details>
+        <details>
+          <summary>
+            <span class="equipment" style="background-position: 66.6667% 100%" aria-hidden="true"></span>
+            <strong>보호대 경량화</strong>
+            <span class="model">KOMINE SK-688 · SK-609</span>
+          </summary>
+          <p><b>2023. 12.</b>살이 좀 쪘는지 몸이 찌뿌둥해서 상체는 SK-688 조끼로, 무릎과 정강이는 SK-609로 바꿨습니다. 부츠 바로 위까지 길이가 기가 막히게 맞았습니다.</p>
+        </details>
+        <details>
+          <summary>
+            <span class="equipment" style="background-position: 100% 100%" aria-hidden="true"></span>
+            <strong>두 번째 스키복</strong>
+            <span class="model">CARVE CPM24A NRE</span>
+          </summary>
+          <p><b>2024. 9.</b>7월에 보고 반했던 건 CPM25B REB. 9월에 실제로 산 건 빨강과 남색의 CPM24A NRE입니다. XL은 너무 커서 L로 교환했습니다. 이렇게 M에서 L로 오는 데 3년이 걸렸습니다.</p>
+        </details>
+      </div>
+      <p class="inventory"><b>26/27</b> 이번 시즌 장비 보급은 없습니다. <span>FA 거지라서요. ㅋㅋㅋㅋ</span></p>
+    </section>
+  </main>
+  <footer class="wrap"><a href="index.html">SpiritFlag 홈</a><a href="#top">정상으로 ↑</a></footer>
+</body>
+</html>

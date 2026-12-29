@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 770" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#ade0ff"/><stop offset=".53" stop-color="#dcf3ff"/><stop offset=".75" stop-color="#fffdf0"/>
+    </linearGradient>
+    <linearGradient id="snow" x2="0" y2="1">
+      <stop stop-color="#fbfeff"/><stop offset=".66" stop-color="#fff"/><stop offset="1" stop-color="#e4f3ff"/>
+    </linearGradient>
+    <g id="cloud">
+      <path fill="#fff" d="M0 50q9-10 27-9Q40 16 63 24C86-12 138-4 153 24q25-6 33 11 38-3 45 15Z"/>
+      <path fill="#effaff" d="M46 50q7-10 27-8 20-23 45-7 15-6 29 5 24-2 28 10Z"/>
+      <path d="M183 60h45m-7-19h17m-118 19h44" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- A packed blue ridge far across the valley -->
+    <path id="copse" fill="currentColor" d="M0 0 6-24l4 13 5-24 7 23 4-13 3 11 6-24 6 25 4-7 6 6 3-14 4 13 6-22 7 30 7-35 7 28 5-9 3 13 5-21 7 26 7-17 4 11 6-24 5 22 7-18 7 31Z"/>
+    <g id="treeline">
+      <use href="#copse"/><use href="#copse" transform="translate(265 1) scale(-1 .84)"/>
+      <use href="#copse" transform="translate(257) scale(1.26 1.05)"/>
+    </g>
+    <!-- Layered boughs carry a different thickness of snow on each side -->
+    <g id="fir">
+      <path fill="#245371" d="M-5-37h10L4 0l-9-1Z"/>
+      <path fill="currentColor" d="M0-156Q-9-125-24-110l10-2q-4 20-20 31l16-1q-7 15-24 29 11 2 17-1-10 26-29 34 19 8 46 0l-2 6q20 0 31-6 18 5 29 0-17-13-27-37l16 4q-12-12-20-29l12 1q-13-12-18-32l10 3Q7-132 0-156Z"/>
+      <path fill="#132e5a" opacity=".32" d="M0-156Q6-128 22-110l-9-3q5 20 18 32L19-82q8 17 20 29L23-57q10 24 27 37-11 5-29 0Q10-14-10-14L0-27-4-25l8-17-10 3L5-68l-10 2L4-93l-7 1 6-29Z"/>
+      <path fill="#e8f8ff" d="M-21-61q-14 25-32 33c-8 5 1 10 11 7l18-7q7 8 20-1 11 6 22-1 9 9 25 9 13-2 5-9Q33-41 22-63Z"/>
+      <path fill="#bbdef9" d="M11-50 2-36l-10-1q-13 11-16 9 7 8 20-1 11 6 22-1 9 9 25 9 13-2 5-9Q33-41 22-63Z"/>
+      <path fill="currentColor" d="M-17-90q-8 25-27 39 16 3 25-1 7 5 17-1 10 3 21 0 13 5 23 2-13-10-23-38Z"/>
+      <path fill="#f9fdff" d="M-17-94q-10 24-27 36-5 7 5 7 10 0 20-7 5 6 17-2 7 5 19-1 9 9 21 9 10 0 3-7-16-15-22-35Z"/>
+      <path fill="#bddffc" d="M13-82Q10-68-2-60q7 5 19-1 9 9 21 9 10 0 3-7-16-15-22-35Z"/>
+      <path fill="currentColor" d="M-12-121q-4 22-19 39 10 2 15 0 11 6 22-2 15 5 26 2-16-18-18-39Z"/>
+      <path fill="#f8fdff" d="M-11-126Q-18-105-33-88c-8 10 7 9 19-1q6 6 17-2 10 8 20 7 15 4 9-5-11-10-19-36Z"/>
+      <path fill="#b9dbf8" d="M12-119Q14-100 3-91q10 8 20 7 15 4 9-5-11-10-19-36Z"/>
+      <path fill="currentColor" d="m-21-107 10-31h20l11 29q-11 2-19-3-16 6-22 5Z"/>
+      <path fill="#fff" d="M-5-154c-3 12-11 29-18 38-5 7 7 7 14 1q6 2 10-5c14 11 25 11 19 1q-10-14-16-35-4-7-9 0Z"/>
+      <path fill="#c2e4fe" d="M1-157q8 25 0 37c14 11 25 11 19 1q-10-14-16-35Z"/>
+    </g>
+    <g id="grove">
+      <use href="#fir" transform="translate(32 -6) scale(.65)"/>
+      <use href="#fir" transform="translate(116 -16) scale(.8)"/>
+      <use href="#fir" transform="translate(75) scale(.94)"/>
+      <use href="#fir" transform="translate(158 5) scale(.48)"/>
+      <use href="#fir" transform="translate(10 7) scale(.41)"/>
+    </g>
+    <g id="gate">
+      <path fill="#bcdef6" opacity=".84" d="m-9 3 104-3 67 11-18 1-54-6-76 3Z"/>
+      <path stroke="#203e6d" stroke-width="5" stroke-linecap="round" d="M0 1v-108M90 1v-108"/>
+      <path fill="currentColor" d="M-2-94q49 7 94 0v48q-43 8-94 0Z"/>
+      <path fill="#fff" d="M-2-89q49 7 94 0v4q-45 7-94 0Zm0 35q49 7 94 0v4q-45 7-94 0Z"/>
+      <path fill="#fff9db" d="M45-83q1 12 12 13-11 2-12 13-2-11-13-13 12-1 13-13Z"/>
+    </g>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h1440v770H0Z"/>
+  <g opacity=".92">
+    <use href="#cloud" transform="translate(-86 146) scale(.92)"/>
+    <use href="#cloud" transform="translate(622 97) scale(.74)"/>
+    <use href="#cloud" transform="translate(1320 180) scale(1.1)"/>
+    <use href="#cloud" transform="translate(918 265) scale(.46)"/>
+    <use href="#cloud" transform="translate(480 354) scale(.55)"/>
+  </g>
+
+  <!-- Low winter sun on the far shoulders of the pass -->
+  <path fill="#effaff" d="M0 452q33-8 71-32l95 52 67-16 47-31 42-2 54 28q47-1 68 21l60-6 47-29 37-5 46-33 23-2 52-26 31 8 30 21 51 12 64 44 37-4 63-41 90 32 79-80 58 30 55-46 55-9 49-47 73 35V621H0Z"/>
+  <path fill="#b8ddf5" d="M0 458l83-25 23 22 48 14 41 25 81-49 45-13 12 26 31-1 65 33 60-15 104-26 15-18 39-14 24-15 38-31-16 35 19 14 51 14 16 18 52 20 69 2 16-18 37-13 32-32 3 23 58 28 36-14 64-62 49 51 38-6 71-41 46-52 96 47V638H0Z"/>
+  <path fill="#dcf1ff" d="m671 402-36 34-25 5-20 17-37 8-42 24 48-12 38-11 83-37 18-18-1-11 12-30Zm38-31 34 46 24 6 51 37 88 21-69-46-21-2-36-19-36-16Z"/>
+  <path fill="#9acadf" d="M0 481 49 465l52 9 31 15 50 19 59 4 43 12 61-31 43-6 36 5 35 12 64-21 63-10 25-9 45 13 34-10 84 25 71-29 65-3 71 24 48-4 106-33 55 12 64-29 63-45 33-2 100-38v278H0Z"/>
+  <path fill="#d2eefc" d="m0 481 49-16 52 9 31 15 50 19 59 4 43 12 61-31 43-6 36 5 35 12 64-21 63-10 25-9 45 13 34-10 84 25 71-29 65-3 71 24-69-7-37-10-62 9-37 23-18 1-61-19-52 12-26-18-46 25-65 7-14 15-43-13-46-10-15 9-32-2-66 32-87-18-35-2-61-30Z"/>
+  <path fill="#78b0d4" d="M0 451q60-12 137 43t195 45q100-34 179-12t176-21q78-19 151 20t191-19q44-13 89-9 77-9 160-58 77-43 162-24v231H0Z"/>
+  <g color="#78b0d4">
+    <use href="#treeline" transform="translate(-12 451) rotate(9) scale(.47 .61)"/>
+    <use href="#treeline" transform="translate(468 544) rotate(-4) scale(.63 .59)"/>
+    <use href="#treeline" transform="translate(666 520) rotate(2) scale(.68 .53)"/>
+    <use href="#treeline" transform="translate(1170 509) rotate(-19) scale(.75 .8)"/>
+  </g>
+
+  <!-- Ribbon of snow opening from the saddle into the near run -->
+  <path fill="#548fb8" d="M0 485q80-20 184 45t235 15q75-25 198-8t226-2q160-11 245-4 78-23 134-22 106-51 218-51v245H0Z"/>
+  <g color="#548fb8">
+    <use href="#treeline" transform="translate(270 577) rotate(-6) scale(.9 .75)"/>
+    <use href="#treeline" transform="translate(800 560) rotate(-4) scale(.95 .85)"/>
+    <use href="#treeline" transform="translate(1145 520) rotate(-8) scale(.84 1.2)"/>
+  </g>
+  <path fill="url(#snow)" d="M0 548C168 533 274 616 460 596c-40-37 96-48 220-60 78-7 155 5 184 24 111-31 270-8 357-39 68 3 114-21 219-3v252H0Z"/>
+  <path fill="#4a85ad" d="M0 543q83-16 154-6 131 17 162 21 96 11 212-20l89-14 96 6c-180 42-157 20-248 63L0 653Z"/>
+  <path fill="#4a85ad" d="M734 530c103 14 131 28 28 40-98 12-75 25 96 58 172 34 342-18 582-33V476q-129-3-223 41-112 31-220 16-73 13-115 8-79-13-148-11Z"/>
+  <path fill="#94c7ea" d="M0 551c237 5 259 73 468 29q99-20 199-39-163 36-82 49c-39 14-189 46-228 128L0 761Z"/>
+  <path fill="#94c7ea" d="M791 568c-118 28 152 52 236 50 151-6 281-86 413-83v203c-168-67-294-41-431-65-219-40-437-72-218-105Z"/>
+  <path fill="#c5e5fd" d="M388 592q26-14 84-26l77-10 88-10-54 15-121 24Z"/>
+  <g color="#397099">
+    <use href="#grove" transform="translate(445 573) scale(.39)"/>
+    <use href="#grove" transform="translate(603 551) scale(.2)"/>
+    <use href="#grove" transform="translate(789 567) scale(.33)"/>
+    <use href="#grove" transform="translate(876 593) scale(.52)"/>
+    <use href="#grove" transform="translate(995 592) scale(.49)"/>
+  </g>
+  <path fill="#e4f4ff" d="M0 528q75-1 267 48t345-26q-176 71-291 127L0 742Z"/>
+  <path fill="#ecf8ff" d="M770 579c76-31 216 47 347-47q74 5 153-30 100-37 170-13v208c-386-100-543-31-670-118Z"/>
+  <path fill="#659fc1" d="M0 533q97-23 252 50 135 28 210 4l-133 52L0 722Z"/>
+  <path fill="#487fac" d="M0 494q72-12 98 6 136 92 217 99 47 15 159-4L251 699 0 681Z"/>
+  <path fill="#75aed2" d="M1440 493q-133 3-223 52t-228 65l-78 7c184 74 383 34 529 65Z"/>
+  <g color="#275a7c">
+    <use href="#grove" transform="translate(332 625) scale(.53)"/>
+    <use href="#grove" transform="translate(238 627) scale(.78)"/>
+    <use href="#grove" transform="translate(124 623) scale(.9)"/>
+    <use href="#grove" transform="translate(-30 591) scale(1.17)"/>
+    <use href="#grove" transform="translate(1139 607) scale(-.64 .64)"/>
+    <use href="#grove" transform="translate(1249 606) scale(-.8 .8)"/>
+    <use href="#grove" transform="translate(1388 604) scale(-1.12 1.12)"/>
+    <use href="#grove" transform="translate(1460 562) scale(-.95 .95)"/>
+  </g>
+  <path fill="#d0eaff" d="M0 572c149 18 280 68 419 36C335 643 297 711 256 770H0Z"/>
+  <path fill="#d0eaff" d="M1440 556c-154 21-278 84-447 60 133 37 254 35 367 154h80Z"/>
+  <path fill="#f3fbff" d="M0 560c166 12 282 90 422 46-115 41-260 34-422 17Zm1440-28c-125 19-224 98-457 82 201 35 320 3 457-6Z"/>
+
+  <path fill="#d4edff" d="M571 577C399 606 247 696 205 770h157q91-68 152-92Z"/>
+  <path fill="#fbfeff" d="M568 582C437 618 308 685 253 770h183Q592 717 754 668q-54-35-118-49-61-8-68-37Z"/>
+  <path fill="#fff" d="M575 579C464 611 353 675 326 744q226-13 404-107Z"/>
+  <path fill="#d1eaff" d="M812 600q48 17 152 14c45 9 86 13 189 26-96 7-112 5-217-4Z"/>
+  <!-- A pair of carving tracks -->
+  <path stroke="#add9f7" stroke-width="2" d="M682 537c53 0 119 13 25 25-233 28-142 39 2 61s310 61-61 152"/>
+  <path stroke="#d3ebfd" stroke-width="4" d="M712 539c54 3 92 15-1 26-214 26-137 31 16 57 192 33 290 78-18 153"/>
+  <path fill="#fbfeff" d="M543 770c302-59 422-104 196-143 170 44-19 81-349 143Z"/>
+  <path fill="#dceffd" d="M831 727q219 1 406 43H952Z"/>
+  <path fill="#fafdff" d="M1252 770q-99-27-278-35 83 5 193 35Z"/>
+  <g stroke="#cae7fd" stroke-width="3" stroke-linecap="round">
+    <path d="M487 717h33m-57 0h11m47-59h51m273-35h23m-13 33h80m20-1h23m-723 58h49m15 0h24m597 3h61m-290 33h67m-98 0h12"/>
+  </g>
+  <use href="#gate" color="#296ec3" transform="translate(737 551) scale(.17)"/>
+  <use href="#gate" color="#fb454f" transform="translate(557 580) scale(.29)"/>
+  <use href="#gate" color="#296ec3" transform="translate(825 629) scale(.5)"/>
+  <use href="#gate" color="#f74048" transform="translate(365 702) scale(.85)"/>
+
+  <!-- Near treeline and safety nets -->
+  <g color="#1b5576">
+    <use href="#grove" transform="translate(88 656) scale(.9)"/>
+    <use href="#fir" transform="translate(40 679) scale(1.63)"/>
+    <use href="#fir" transform="translate(128 672) scale(1.15)"/>
+    <use href="#grove" transform="translate(1378 646) scale(-1.1 1.08)"/>
+    <use href="#fir" transform="translate(1310 666) scale(1.09)"/>
+    <use href="#fir" transform="translate(1406 662) scale(1.88)"/>
+  </g>
+  <path fill="#f1faff" d="M0 648q48-11 125 6 91 17 220-22Q212 686 68 728L0 711Zm1440-29q-138 62-298 12 83 47 298 86Z"/>
+  <path fill="#fb4b52" opacity=".72" d="M0 663q201 30 329-40l-1 17Q207 710 0 730Zm1440-8q-81 18-288-27l1 12q219 88 287 71Z"/>
+  <path stroke="#d53545" stroke-width="4" d="M0 663q201 30 329-40m1111 32q-81 18-288-27M0 730q207-20 328-90m1112 71q-68 17-287-71"/>
+  <path stroke="#f43546" stroke-width="5" stroke-linecap="round" d="M52 650v77m111-67v44m76-55v31m52-48v24m38-37v21m823-17v17m49-11v32m81-20v52m98-51v75"/>
+  <path fill="#cde7fd" d="M0 705q154-8 301-52-111 20-218 117H0Zm1440-8q-118-7-257-40 138 59 165 113h92Z"/>
+  <path fill="#a8d3f6" d="M0 741q102-27 172-40-91 26-117 69H0Zm1440-26q-66-11-130-33 62 25 130 77Z"/>
+  <path fill="#fff" d="M0 731q116-26 198-42-74 2-198 32Zm1440-27q-70-12-160-19l160 28Z"/>
+</svg>
