@@ -17,10 +17,10 @@ document.querySelector('a[href="#story"]').addEventListener('click', () => {
 const items = [
   ['WATERPROOF', 'W7', '국내용 슈트 · 5mm', '양쪽 허벅지에 포켓이 있습니다. 빈칸이 두 개 생겼습니다. 뭘 더 사야 할까요?'],
   ['WATERPROOF', 'Neoskin', '해외용 슈트 · 1mm', '수면 아래가 궁금해서 시작한 취미가 어느새 해외용 슈트까지 갖추게 됐습니다.'],
-  ['WATERPROOF', 'Hair Protector', '해외용 후드', '유령에게 씌워 보았습니다. 보호할 머리카락이 없습니다.'],
+  ['WATERPROOF', 'Hair Protector', '해외용 후드', '바닷속에서도 앞머리는 소중합니다.'],
   ['WATERPROOF', 'H2 Long', '국내용 롱 후드', '목 아래까지 길게 내려오는 후드입니다.'],
   ['WATERPROOF', 'G1 Gloves', '글러브 · 3mm', '손에는 워터프루프 G1, 손목에는 가민 G1. 제조사가 달라도 세트 같은 기분입니다.'],
-  ['WATERPROOF', 'B2 Semidry Boots', '부츠 · 6.5mm', '착용 조건이 하나 있습니다. 발이 있어야 합니다.'],
+  ['WATERPROOF', 'B2 Semidry Boots', '부츠 · 6.5mm', '슈트가 5mm인데 부츠가 6.5mm입니다. 제 발이 제일 호강합니다.'],
   ['WATERPROOF', 'T30 Swimsuit', '스윔슈트', '블랙에 청록색 포인트가 들어간 반바지형 스윔슈트입니다.'],
   ['TUSA', '교정렌즈 마스크', '블랙 · 2안식', '바닷속이 보고 싶어서 들어갔는데 안 보이면 억울하잖아요. 명동 아이닥안경에서 교정렌즈를 부착했습니다. 협찬 아닙니다. 내돈내산입니다.'],
   ['GARMIN', 'Descent G1 Solar', '다이브 컴퓨터 · 블랙', '하루 종일 컴퓨터 앞에 앉아 있다가 바다에 들어가려고 컴퓨터를 하나 더 샀습니다.'],

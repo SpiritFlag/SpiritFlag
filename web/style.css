@@ -58,11 +58,33 @@ button {
 button svg, .icon { stroke: var(--blue); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
 button:hover { background: #fff; transform: translateY(-2px); border-color: var(--blue); }
 button:active { transform: scale(.97); }
-.mascot { position: absolute; width: min(42%, 534px); right: 0; bottom: calc(var(--land) * .5); pointer-events: none; }
-.spirit { width: 100%; overflow: visible; }
+.mascot {
+  position: absolute;
+  width: min(40%, 498px);
+  right: 0;
+  bottom: calc(var(--land) * .4);
+  pointer-events: none;
+  isolation: isolate;
+}
+.mascot::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 9%;
+  width: 55%;
+  height: 4%;
+  background: #44622340;
+  border-radius: 50%;
+  filter: blur(3px);
+  z-index: -1;
+}
+.mascot img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
+.mascot .windblown, .windy .waving { display: none; }
+.windy .windblown { display: block; animation: breeze .85s ease-in-out infinite; }
+.windy::before { opacity: .5; }
 .speech {
   position: absolute;
-  bottom: 70%; right: 55%;
+  bottom: 84%; right: 83%;
   padding: .6em 1.1em;
   background: white;
   border: 2px solid var(--ink);
@@ -73,22 +95,9 @@ button:active { transform: scale(.97); }
   transform: rotate(-5deg);
 }
 .speech:empty { display: none; }
-.float { animation: float 4s ease-in-out infinite; }
-.shadow, .eyes { transform-origin: center; transform-box: fill-box; }
-.shadow { animation: shadow 4s ease-in-out infinite; }
-.eyes { animation: blink 6s infinite; }
-.gust { opacity: 0; }
-.fabric { animation: ripple 4s ease-in-out infinite; }
-.windy .fabric { animation: wave .48s ease-in-out infinite; }
-.windy .gust { animation: gust .85s ease-out infinite; }
-.windy .float { animation: breeze .9s ease-in-out infinite; }
-@keyframes float { 50% { transform: translateY(-9px); } }
-@keyframes shadow { 50% { opacity: .28; transform: scaleX(.88); } }
-@keyframes blink { 0%, 43%, 47%, 100% { transform: scaleY(1); } 45% { transform: scaleY(.08); } }
-@keyframes ripple { 50% { transform: skewY(-3deg) scaleX(.98); } }
-@keyframes wave { 50% { transform: skewY(-11deg) scaleX(1.07); } }
-@keyframes gust { from { opacity: 0; transform: translateX(-30px); } 35% { opacity: 1; } to { opacity: 0; transform: translateX(10px); } }
-@keyframes breeze { 50% { transform: translate(18px, -15px) rotate(3deg); } }
+@keyframes breeze {
+  50% { transform: translate(3%, -4%) rotate(3deg); }
+}
 
 section {
   display: grid;
@@ -121,10 +130,13 @@ footer a { font-size: .86rem; letter-spacing: .03em; }
   h1 { font-size: 9.4vw; }
   section { grid-template-columns: 35% 1fr; }
   .links { font-size: .94rem; }
-  .speech { font-size: .88rem; right: 51%; }
+  .speech { font-size: .88rem; right: 77%; }
+}
+@media (min-width: 736px) and (max-width: 1250px) {
+  .mascot .speech { bottom: max(90%, 356px); right: 70%; }
 }
 @media (max-width: 735px) {
-  .hero { height: clamp(600px, 400px + 60vw, 786px); --land: clamp(132px, 22vw, 165px); }
+  .hero { height: clamp(600px, 432px + 60vw, 800px); --land: clamp(132px, 22vw, 165px); }
   .sky { top: 42%; height: 46%; background-size: 195% 100%; background-position: 7% top; }
   .land { background-size: 120% 100%; background-position: 42% bottom; }
   nav { padding-top: 19px; }
@@ -137,8 +149,8 @@ footer a { font-size: .86rem; letter-spacing: .03em; }
   .intro p { font-size: clamp(1.05rem, 4.5vw, 1.3rem); margin-top: 1.2rem; }
   button { font-size: .9rem; margin: 24px auto 0; padding: 8px 16px; gap: 7px; }
   button svg { width: 19px; }
-  .mascot { width: clamp(250px, 73vw, 358px); right: 1%; bottom: calc(var(--land) * .44); }
-  .speech { right: 47%; bottom: 76%; padding-inline: .85em; }
+  .mascot { width: clamp(235px, 69vw, 320px); right: 5%; bottom: calc(var(--land) * .36); }
+  .speech { right: 46%; bottom: 94%; padding-inline: .85em; }
   .stage { width: 94%; }
   section { display: block; padding-block: 46px; scroll-margin-top: .5rem; }
   h2 { margin-bottom: 28px; gap: 10px; font-size: 1.53rem; }

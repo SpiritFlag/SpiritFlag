@@ -25,20 +25,18 @@ figure, blockquote, dl, dd { margin: 0; }
 #cheer:active { transform: translateY(3px); box-shadow: 0 1px 0 #99172f; }
 .cheer-zone { position: relative; }
 .fan { width: 100%; overflow: visible; }
-.singer { transform-origin: 50% 75%; animation: sing 3.4s ease-in-out infinite; }
-.music { animation: float 3s ease-in-out infinite; }
+.singer { position: absolute; inset: 0; transform-origin: 50% 75%; animation: sing 3.4s ease-in-out infinite; }
+.singer img { width: 100%; height: 100%; object-fit: contain; }
+.sing-along, .cheering .ready { display: none; }
+.cheering .sing-along { display: block; }
+.music { animation: notes 1.6s ease-in-out infinite alternate; }
 .cheering .singer { animation: dance .57s ease-in-out infinite; }
 .cheering .music, .cheering .glints { animation: notes .57s ease-in-out infinite alternate; }
-.bat.left { transform-origin: 160px 280px; }
-.bat.right { transform-origin: 370px 280px; }
-.cheering .bat.left { animation: clap .57s ease-in-out infinite; }
-.cheering .bat.right { animation: clap .57s ease-in-out -.28s infinite; }
-.shout { position: absolute; top: 16%; right: 76%; padding: 10px 18px; border-radius: 30px; font-size: clamp(.9rem, 1.35vw, 1.1rem); background: white; border: 2.5px solid var(--ink); transform: rotate(-6deg); font-weight: 700; white-space: nowrap; }
+.shout { position: absolute; top: 10%; right: 82%; padding: 10px 18px; border-radius: 30px; font-size: clamp(.9rem, 1.35vw, 1.1rem); background: white; border: 2.5px solid var(--ink); transform: rotate(-6deg); font-weight: 700; white-space: nowrap; }
 .shout:empty { display: none; }
 @keyframes sing { 50% { transform: translateY(-8px) rotate(2deg); } }
 @keyframes dance { 0%, 100% { transform: rotate(-5deg); } 25%, 75% { transform: translateY(-16px); } 50% { transform: rotate(5deg); } }
-@keyframes clap { 50% { transform: rotate(12deg); } }
-@keyframes notes { to { transform: translateY(-18px); } }
+@keyframes notes { to { transform: translateY(-12px); } }
 
 /* In the stands, from the afternoon snack to the evening chorus. */
 .baseball #stands {
@@ -93,7 +91,7 @@ figure, blockquote, dl, dd { margin: 0; }
 .prologue p + p, .innings-story p + p { margin-top: 1em; }
 blockquote { font-size: clamp(1.25rem, 1.8vw, 1.66rem); font-weight: 750; letter-spacing: -.055em; color: #ad1937; margin: 1em 0; line-height: 1.5; }
 .prologue figure { flex: none; width: 30%; text-align: center; }
-.snack { transform: rotate(5deg); height: auto; width: clamp(145px, 13vw, 195px); margin: 0 auto 10px; }
+.snack { height: auto; width: min(100%, 280px); margin: 0 auto 14px; }
 .prologue figcaption { font-size: 1rem; font-weight: 650; line-height: 1.55; color: #314257; }
 
 /* The scoreboard stays in view as the story advances. */
@@ -152,7 +150,9 @@ blockquote { font-size: clamp(1.25rem, 1.8vw, 1.66rem); font-weight: 750; letter
 .song .promise { margin-block: 1em 3.5em; font-weight: 650; color: #fff5da; font-size: 1.16em; }
 .song .we { color: white; font-size: 1.48em; margin-top: .4em; letter-spacing: -.05em; font-weight: 750; line-height: 1.5; }
 .night { overflow: hidden; }
-.night img { width: 100%; height: auto; }
+.night-view img { width: 100%; height: auto; }
+.night-view::after { content: ""; position: absolute; inset: 0; background: url("wiz-night.svg") center / 100% 100% no-repeat; pointer-events: none; }
+.night-view { position: relative; mask-image: linear-gradient(transparent, black 14%, black 92%, transparent); }
 .night figcaption { padding: 4.5em 6% 4em; color: #d2dcf0; font-size: 1rem; line-height: 1.95; }
 .night figcaption span { display: inline-block; }
 .baseball footer { border-color: #263451; color: #b5c6e1; }
@@ -172,13 +172,14 @@ blockquote { font-size: clamp(1.25rem, 1.8vw, 1.66rem); font-weight: 750; letter
   .board th, .board td, .board thead th { font-size: .81rem; }
   .innings a { font-size: .89rem; }
   .opener p { font-size: 1.08rem; }
-  .shout { top: 6%; }
+  .shout { top: 2%; padding: 8px 14px; }
   .prologue figure { width: 28%; }
   .record dl > div { grid-template-columns: 22% 45% 33%; }
   .record dd, .record b { font-size: .93rem; }
   .record dt { font-size: 1.06rem; }
 }
 @media (max-width: 800px) {
+  .shout { top: -4%; }
   .admission { gap: 16px; }
   .admission h1 { font-size: clamp(1.5rem, 4vw, 2rem); }
   .ticket { font-size: 1rem; }
@@ -205,16 +206,16 @@ blockquote { font-size: clamp(1.25rem, 1.8vw, 1.66rem); font-weight: 750; letter
   .innings-story article { scroll-margin-top: calc(var(--board-height, 200px) + 24px); }
   .innings-story article + article { margin-top: 64px; }
   .innings-story article > p:not(.tag) { font-size: 1.06rem; }
-  .night img { width: 132%; margin-left: -16%; }
+  .night-view { width: 132%; margin-left: -16%; }
 }
 @media (max-width: 735px) {
   .park { min-height: 0; background-size: auto 460px; background-position: 50% 100%; background-color: #a1dcff; }
-  .daytime { position: static; transform: none; display: flex; flex-direction: column; text-align: center; padding: 48px 0 116px; gap: 28px; }
+  .daytime { position: static; transform: none; display: flex; flex-direction: column; text-align: center; padding: 48px 0 102px; gap: 56px; }
   .opener h1 { font-size: clamp(2.1rem, 9.3vw, 3.45rem); }
   .opener p { font-size: clamp(.97rem, 4.1vw, 1.2rem); margin-top: 1.12em; }
   #cheer { font-size: .96rem; padding: 11px 20px; margin: 22px auto 0; }
   .cheer-zone { width: min(94%, 357px); }
-  .shout { right: 50%; top: -12px; transform: translateX(50%) rotate(-4deg); padding: 7px 12px; font-size: .84rem; }
+  .shout { right: 50%; top: -36px; transform: translateX(50%) rotate(-4deg); padding: 7px 12px; font-size: .84rem; }
   .in-the-stands { flex-direction: column; text-align: center; gap: 24px; text-wrap: balance; }
   .cheer-kit { width: min(70%, 250px); }
   .in-the-stands h2 { font-size: clamp(1.45rem, 6.2vw, 1.9rem); }
@@ -232,7 +233,7 @@ blockquote { font-size: clamp(1.25rem, 1.8vw, 1.66rem); font-weight: 750; letter
   .prologue { display: block; padding: 30px 0 34px; }
   .prologue p, .innings-story article > p:not(.tag) { font-size: 1rem; line-height: 1.8; }
   .prologue figure { margin-top: 30px; width: auto; }
-  .snack { width: 120px; }
+  .snack { width: min(72%, 215px); }
   .prologue figcaption { font-size: .95rem; }
   .tag { font-size: .81rem; }
   .innings-story .tag { font-size: .89rem; }
@@ -243,7 +244,7 @@ blockquote { font-size: clamp(1.25rem, 1.8vw, 1.66rem); font-weight: 750; letter
   .record h2 { font-size: clamp(1.2rem, 4.9vw, 1.7rem); }
   .record dl > div { padding-block: 16px; }
   .record dl > div:last-child { padding-bottom: 0; border: 0; }
-  .night img { width: 166%; margin-left: -33%; }
+  .night-view { width: 148%; margin-left: -24%; }
   .night figcaption { font-size: .96rem; padding-block: 3.2em; }
   .night figcaption span { display: block; }
 }

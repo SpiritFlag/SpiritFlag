@@ -18,14 +18,16 @@ button[aria-pressed="true"] { background: #152c4c; color: white; }
 .opening p { margin: 1.4rem 0 1.9rem; font-weight: 550; font-size: clamp(1.05rem, 1.45vw, 1.32rem); line-height: 1.65; letter-spacing: -.045em; }
 .bag-link { display: inline-flex; gap: 10px; align-items: center; background: var(--ink); color: white; padding: 14px 24px; border-radius: 40px; font-weight: 650; transition: background .2s; }
 .bag-link:hover { color: white; background: var(--blue); }
-.wardrobe { --suit: #273956; --hood: #253653; --hands: #253954; width: min(97%, 544px); justify-self: center; }
-.wardrobe.travel { --suit: #10283d; --hood: #13243c; --hands: white; }
+.wardrobe { width: min(97%, 544px); justify-self: center; }
 .travel-kit, .travel .local-kit { display: none; }
-.travel .travel-kit { display: inline; }
-.diver { width: 100%; overflow: visible; }
-.swimmer { animation: float 4s ease-in-out infinite; }
+.travel .travel-kit { display: block; }
+.diver { position: relative; pointer-events: none; }
+.diver svg { width: 100%; overflow: visible; }
+.swimmer { position: absolute; inset: 0; animation: swim 4s ease-in-out infinite; }
+.swimmer img { width: 100%; height: 100%; object-fit: contain; }
 .shoal { animation: drift 5s ease-in-out infinite; }
 .bubbles { animation: rise 4s ease-in-out infinite; }
+@keyframes swim { 50% { transform: translateY(-9px); } }
 @keyframes drift { 50% { transform: translate(-7px, 5px); } }
 @keyframes rise { 50% { transform: translate(4px, -13px); opacity: .72; } }
 .outfits { display: flex; width: fit-content; margin: -1% auto 0; padding: 5px; background: #fff; border-radius: 30px; box-shadow: 0 5px 15px #145f9320; }
